@@ -1,0 +1,29 @@
+// MARK: - Widget Descriptions
+"widgetDescription" = "Track your fasting progress";
+"lockScreenWidgetDescription" = "Quick glance at your fasting progress";
+
+// MARK: - Widget States
+"readyToStart" = "Ready to start";
+"readyToStartFasting" = "Ready to start fasting";
+"tapToOpen" = "Tap to open app";
+"remaining" = "remaining";
+"goalReached" = "Goal reached!";
+"fastageReady" = "Fastage · Ready";
+
+// MARK: - Fasting Stages (Full)
+"stageFed" = "Fed State";
+"stageEarlyFasting" = "Early Fasting";
+"stageFatBurning" = "Fat Burning";
+"stageKetosis" = "Ketosis";
+"stageDeepKetosis" = "Deep Ketosis";
+"stageAutophagy" = "Autophagy";
+"stageDeepAutophagy" = "Deep Autophagy";
+
+// MARK: - Fasting Stages (Short — Lock Screen)
+"stageFedShort" = "Fed";
+"stageEarlyShort" = "Early";
+"stageBurningShort" = "Burning";
+"stageKetosisShort" = "Ketosis";
+"stageDeepShort" = "Deep";
+"stageAutophagyShort" = "Autophagy";
+"stageDeepAutoShort" = "Deep Auto";

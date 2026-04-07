@@ -1,0 +1,13 @@
+// MARK: - Watch Timer
+"stopFastingAlertTitle" = "Stop Fasting?";
+"stopFastingAlertMessage" = "Your fasting progress will be saved.";
+"stopFasting" = "Stop";
+"cancel" = "Cancel";
+"ok" = "OK";
+"startFasting" = "Start";
+"readyToFast" = "Ready to fast";
+"fastingComplete" = "Done!";
+
+// MARK: - Watch Connection
+"watchConnectionError" = "iPhone Not Connected";
+"watchConnectionErrorMessage" = "Open the Fastage app on your iPhone to sync.";

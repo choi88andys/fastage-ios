@@ -1,0 +1,29 @@
+// MARK: - Widget Descriptions
+"widgetDescription" = "단식 진행 상황 추적";
+"lockScreenWidgetDescription" = "단식 진행 빠르게 확인";
+
+// MARK: - Widget States
+"readyToStart" = "시작 준비 완료";
+"readyToStartFasting" = "단식 시작 준비 완료";
+"tapToOpen" = "탭하여 앱 열기";
+"remaining" = "남음";
+"goalReached" = "목표 달성!";
+"fastageReady" = "Fastage · 준비";
+
+// MARK: - Fasting Stages (Full)
+"stageFed" = "소화 단계";
+"stageEarlyFasting" = "초기 단식";
+"stageFatBurning" = "지방 연소";
+"stageKetosis" = "케토시스";
+"stageDeepKetosis" = "심화 케토시스";
+"stageAutophagy" = "자가포식";
+"stageDeepAutophagy" = "심층 자가포식";
+
+// MARK: - Fasting Stages (Short — Lock Screen)
+"stageFedShort" = "소화";
+"stageEarlyShort" = "초기";
+"stageBurningShort" = "연소";
+"stageKetosisShort" = "케토시스";
+"stageDeepShort" = "심화";
+"stageAutophagyShort" = "자가포식";
+"stageDeepAutoShort" = "심층";

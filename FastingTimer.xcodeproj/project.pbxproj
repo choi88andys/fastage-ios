@@ -1,0 +1,1736 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00C4241FD3DD53EAC18624AD /* SharedConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A5AC739A8BD9B10F59E63F9 /* SharedConstants.swift */; };
+		00F7BAD0F84D8D180CF19795 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5C68EA22FF5213DC64ACE41 /* OnboardingView.swift */; };
+		011875B5E14C594866A39EE6 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 173DF7792E550D2D9E0E7BE4 /* PaywallView.swift */; };
+		055BCA1A913A9689B8F934FB /* FeatureFlags.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB01B421389681F6047C5BFB /* FeatureFlags.swift */; };
+		066E824852199ACE6935E093 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 573DCF238FB8C5D00522A146 /* AppDelegate.swift */; };
+		068B2A96A9EEC99161F97FA7 /* FastingRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8FB9C3B85F63BB6492B16EF /* FastingRecord.swift */; };
+		098918A09084FAB3C8A8692F /* StatisticsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 915358801364ED0960FE3FE9 /* StatisticsViewModel.swift */; };
+		0B1BF22094797DDF4CB48301 /* WatchConnectivityServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4B465A0852E20E0929FF7FA /* WatchConnectivityServiceTests.swift */; };
+		0BD7976172B55E41E382EB06 /* DexcomService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BDA909140C8F7FF61993F71C /* DexcomService.swift */; };
+		12DA41C3DE82688FBB74303B /* FastingTimerViewModelMockTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C084C3A6197F648876166E0 /* FastingTimerViewModelMockTests.swift */; };
+		138D36195BD3F29624F11BE9 /* GlucoseOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7FA91D393A6EBA590AF20A2C /* GlucoseOverlayView.swift */; };
+		14B6EFDDF677D368E4022972 /* FastingState.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB38646F7D8F8C235463A6B2 /* FastingState.swift */; };
+		15CE1FFD36C869BF78F484A6 /* GlucoseReading.swift in Sources */ = {isa = PBXBuildFile; fileRef = B53601BDB1A0DF427E3C8281 /* GlucoseReading.swift */; };
+		1813A0BC199E06A34AFC5EF1 /* HealthKitGlucoseTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 446A6C16BA93314EF7979B56 /* HealthKitGlucoseTests.swift */; };
+		18CA256BE621F9BA321C6A68 /* AppInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2812A044AB9E4C4CB6046851 /* AppInfo.swift */; };
+		19C03613F54BC1DE67242BD9 /* ExerciseLogView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B318863A02BE76277ECEEFCA /* ExerciseLogView.swift */; };
+		1AF6D1A18566D3B1E514F97B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BDF86297E08EBBADC789DCE7 /* Assets.xcassets */; };
+		1B4241844E7195F26B17A18C /* FastingTimerWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4854C966758CE6DBB3DA17D7 /* FastingTimerWatchApp.swift */; };
+		1D7E046B5B63613CC2DFF89B /* HistoryViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DED94E578ADF053ADE7C7E1E /* HistoryViewModelTests.swift */; };
+		1E2C7DC851562B48D7C3DF5B /* NotificationPermissionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD27EE5B709FE255C0AF2E98 /* NotificationPermissionView.swift */; };
+		212994183D4FEF1ABF6D07D8 /* InsightsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EE7838F92583B0A78D545DF /* InsightsViewModel.swift */; };
+		225DD439E54AFCD7A58DF909 /* UnifiedGlucoseChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC54B177D5BEA344560A7991 /* UnifiedGlucoseChartView.swift */; };
+		22DF835B0702019991AC9E41 /* FastingLiveActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = B690314342F8C32E87AD1DE1 /* FastingLiveActivity.swift */; };
+		271F94E177DEFCE3CA81F1DA /* KeychainService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D7E473F215EA926505EA10E /* KeychainService.swift */; };
+		2772640FB2D1B6C1F5F416A5 /* DevToolsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5319E5E056761C90AFBB5C6 /* DevToolsView.swift */; };
+		27DFB67AA4E4C9A608AE24F8 /* Achievement.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5424845C9FDFECC04BBAEA61 /* Achievement.swift */; };
+		287E376AF273C8DC035E7E83 /* PlanSelectorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1F8672E45E4730678CDECDD /* PlanSelectorView.swift */; };
+		288A4400824736E4110A02E4 /* TimerGlucoseBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 92495F906E92F6FB69594694 /* TimerGlucoseBadge.swift */; };
+		28A14629EA0A5D78A16DB7DF /* WatchSessionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F3708054D6739825AC0531B /* WatchSessionService.swift */; };
+		2B239D09F45A8EFD258E8196 /* MealResponseScoreView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FD16FC1448EE884BCBF10A0 /* MealResponseScoreView.swift */; };
+		2D802A805B28658A95197D14 /* GlucoseReadingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC2157883F5ABA9948B220F4 /* GlucoseReadingTests.swift */; };
+		2F7F0AD5A00418EAEBA44071 /* HistoryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DFAF786C6FBE35E48D67C83 /* HistoryViewModel.swift */; };
+		33AE1733721C3321BBB46D93 /* GlucoseAnalyticsEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 112F39D34D6D28BBA4BC0E29 /* GlucoseAnalyticsEngineTests.swift */; };
+		3413F61E1328BCA9DA0E174F /* AchievementCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3E0AABFB38CBC1C4514AC94 /* AchievementCardView.swift */; };
+		35BA4D264C7ED22B6EDFDE45 /* StatChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B18D758B2FA9F7ECD1C2982 /* StatChartView.swift */; };
+		36D440F857602CBBA01B5F96 /* CircularProgressView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF25D303CB104A5631CBACAB /* CircularProgressView.swift */; };
+		3CDC4EA9D180CD4595DCA8E7 /* Date+.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D7082000B64D4DDBB87DF8A /* Date+.swift */; };
+		3DF55FBFF029892763EB9C26 /* FastingStateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBCC909204AA8F9E06B0E47F /* FastingStateTests.swift */; };
+		40752A3061324B093265CEE8 /* FastingActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52ACC9D60355B234FCC86FA5 /* FastingActivityAttributes.swift */; };
+		488C2ABEAB49C1F7EBFD18E7 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = C092B161CDAFEFA075D35AFF /* Localizable.strings */; };
+		4D0D1E1B09CB76AB15F9618A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA7ECD7E7E7D19F5B516ED33 /* Assets.xcassets */; };
+		4E10CACA7BB9154F1B673E27 /* TimeInterval+.swift in Sources */ = {isa = PBXBuildFile; fileRef = 970AE660933F345823B0C2C3 /* TimeInterval+.swift */; };
+		4F91DAB90D9DF7019CB7D13C /* WatchTimerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C43A439C8124F7727DFD674 /* WatchTimerView.swift */; };
+		50F0AEA9B404CE437AFBA4D7 /* FastingState.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB38646F7D8F8C235463A6B2 /* FastingState.swift */; };
+		55C7DEA96BACBC9A94C21D56 /* WatchConnectivityService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BACFA36ACB3612BA10A20396 /* WatchConnectivityService.swift */; };
+		569B44A22CB1A9B761C3AE35 /* WeightInsightContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83F83C1555578404AD275E93 /* WeightInsightContent.swift */; };
+		574E3D7FE2E2FC7CFAFCB043 /* GlucoseEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = E09092D4433B109A84C579C2 /* GlucoseEvent.swift */; };
+		5791D37E8186B3FBEF5F9233 /* MetricKitService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7FEC78356FD9E463E2B93054 /* MetricKitService.swift */; };
+		57DD6B95DF2BF4672A1A700C /* StatisticsViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0E90EDB104B1ED7EAAFDC1 /* StatisticsViewModelTests.swift */; };
+		599C2E389CF6F6B2579A57E7 /* OnboardingViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6CD0F64DE3230562D6918C89 /* OnboardingViewModelTests.swift */; };
+		5ACE092707F3B2394974B6E2 /* DevConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C4B2F841D1E4DDB073F8D7C /* DevConfiguration.swift */; };
+		5BFC4BC49A0E233FD118344D /* HealthKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3F4666E1A9BBE653F424A9D6 /* HealthKit.framework */; };
+		5EEB90F2E432CBFA61AD0638 /* HealthKitService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AFD0BA6ACD610A73C563D57 /* HealthKitService.swift */; };
+		6273BFFAD20786A9B0FDBF5B /* StoreKitServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4248AB4A1FA7942EA644EBE /* StoreKitServiceTests.swift */; };
+		652988030D666D9A25582F9E /* Values.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77B33A218AF80E07B589636B /* Values.swift */; };
+		66924FC6DEC0CB553CD6EFE3 /* NetworkRetryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D267A53946DAF3A25DC93C87 /* NetworkRetryTests.swift */; };
+		68B44F348EE855516EE4B16F /* FastingTimerWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 7D62419FE978C3EE0A05A057 /* FastingTimerWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		6A77E63A9E55E92CEE5827B9 /* GlucoseAnalyticsEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1AFEF34CC4271435254BA0D9 /* GlucoseAnalyticsEngine.swift */; };
+		6C1309E7C649C1B5FDB9384B /* FastingStage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8898AE223331EDD2050D67D5 /* FastingStage.swift */; };
+		6EA26EC472BA0AC56B7F6EAD /* OnboardingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68FB8CB4F1AAB0D2686F0C82 /* OnboardingViewModel.swift */; };
+		74E88AB4B0081D7CCD074949 /* Configuration.storekit in Resources */ = {isa = PBXBuildFile; fileRef = 66F284C0ECD54F19BE84E56B /* Configuration.storekit */; };
+		75C9EFF1B724079ED3CD29B8 /* HomeWidgetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F976E9C9202811E5E3A29DC /* HomeWidgetView.swift */; };
+		79CEEF6453E6B44252BE111F /* ServiceProtocols.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F9E148A25A83B739DDB6055 /* ServiceProtocols.swift */; };
+		7B9A0DB06845711FC3F177C1 /* DexcomServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D8DF5B0046129776CF7AC4E /* DexcomServiceTests.swift */; };
+		7F91510DC68198627CCE88CA /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33786A66D619FE064E70BC06 /* SplashView.swift */; };
+		8286B1C7C1A2E20DCF774B9D /* FastingTimerMigrationPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = D35FDFCD3C8928FD75C9C4D2 /* FastingTimerMigrationPlan.swift */; };
+		8290FC59985529F978FE385D /* SubscriptionViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 507FA24C88AEB68F07AA47BA /* SubscriptionViewModel.swift */; };
+		83DA2C659A30CDC71C722FFC /* GlucoseLogDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9711CE36B88A2A0B78A6312B /* GlucoseLogDashboardView.swift */; };
+		841E38795F6570A7F3B16852 /* FastingPlanTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88D96D1A7214C1DB62DFA50B /* FastingPlanTests.swift */; };
+		84702E81EF793AD4CD6337A7 /* FastingState.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB38646F7D8F8C235463A6B2 /* FastingState.swift */; };
+		852A8DD254E060C4C2CBE38C /* GlucoseViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEF018D24A972A435EC43804 /* GlucoseViewModelTests.swift */; };
+		85CE58461B3E541DA5949AB7 /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = C64E87502E212AA8E63378D0 /* DesignSystem.swift */; };
+		86C0FAA1AF7AB88FABB134E4 /* FastingTimerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D70D59C3FCFB5C9F18855291 /* FastingTimerApp.swift */; };
+		86FA96B02CD60D7D8553B208 /* WeeklyInsightsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB865DAA0EA73FBB872442D0 /* WeeklyInsightsView.swift */; };
+		88D2519CC385E5F4A3C9649F /* Strings.swift in Sources */ = {isa = PBXBuildFile; fileRef = A220BAA7C23B4F1BF541D5FF /* Strings.swift */; };
+		8907C95781A81CA1C48840E4 /* PlanSelectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99DE51A0081F7D1D19458F30 /* PlanSelectionView.swift */; };
+		891F955DE3EFE797088C1CDF /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90AA78250DC2043D442FDF9B /* NotificationService.swift */; };
+		9459BEB3A80AD04B5D39DCA8 /* LiveActivityServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD77DC187E2530D646979356 /* LiveActivityServiceTests.swift */; };
+		94CF8B4E645679EB8BAAF2DD /* HealthKitServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B60AB7E2CD49F311B895527 /* HealthKitServiceTests.swift */; };
+		986A45AB94079DF0BB33D05B /* StatisticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9E338DDB4CE6C9461910050 /* StatisticsView.swift */; };
+		98FFF4874DD5388644A468B8 /* HomeWidgetProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96795B423C274E941B560D71 /* HomeWidgetProvider.swift */; };
+		99C07DA6E8E2319BA2C3B1D0 /* SchemaV1.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46D0B6DED1A2B83C6E453E0D /* SchemaV1.swift */; };
+		99DB42C238B5AE28DF9F9F01 /* GlucoseViewModelMockTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8BA1732604322E48468CCE6 /* GlucoseViewModelMockTests.swift */; };
+		9C28C80EC7BDA5AE3F2D379F /* GlucoseTrendChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEA8138EDEF7EFBBD4847C3B /* GlucoseTrendChartView.swift */; };
+		9E9C78615EB58CFD3FCAF1F2 /* WidgetDesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9848F7D978FCFA8FF1F6911B /* WidgetDesignSystem.swift */; };
+		9ED7BE3E6054A6486D54FF33 /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74347EA00414270FB569970B /* RootTabView.swift */; };
+		A0CB5CAB86154D65D9B17239 /* AchievementsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87F521ED403725DA038901A7 /* AchievementsViewModel.swift */; };
+		A1FA0F841FA4EA474076B232 /* Color+.swift in Sources */ = {isa = PBXBuildFile; fileRef = 551A59A8B5A51FFDC110744B /* Color+.swift */; };
+		A74610DCC222683301478E86 /* MealLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D296C2165CCCD05D7119E23 /* MealLog.swift */; };
+		A82BE0CE7E3A71969CCD066F /* PricingOptionButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC08BCC6CBC1C5B51EFED0E5 /* PricingOptionButton.swift */; };
+		A8576AE190BC71344D5D57BF /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = ADFB56F2C3179C142A214DFA /* Localizable.strings */; };
+		AC479CB10E56AD428565431E /* GlucoseInsightContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA7E9C57F8D83955C1017088 /* GlucoseInsightContent.swift */; };
+		ADC9F147EE84BB9269CE200F /* ScreenshotSeeder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 670FBE86A2D070A5C01346FC /* ScreenshotSeeder.swift */; };
+		AF05697EC715CC7AD6D7B275 /* AchievementsGridView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3A90D6728F3D9961D02ABAB /* AchievementsGridView.swift */; };
+		B24ECBABABC77B08FE0154A2 /* SubscriptionViewModelMockTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCFB9851479F680C9D848118 /* SubscriptionViewModelMockTests.swift */; };
+		B30489801F9BCFB38D29E281 /* NetworkMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C87D3228B47AAC538671D8C /* NetworkMonitor.swift */; };
+		B3A72808459270DE0F21BC3E /* FastingTimerViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC6397B50769DA7E4DA1692A /* FastingTimerViewModelTests.swift */; };
+		B46B50AE73099D64AB079C39 /* HapticService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C908982C3B9C108A75A885E /* HapticService.swift */; };
+		B604507146C979F0195D0D67 /* AchievementsViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 093697ED21661A82E2B0C4E6 /* AchievementsViewModelTests.swift */; };
+		B72211961B1CAEBD9619DE1B /* FastingStageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 295CEA9B47013C9982A079F5 /* FastingStageView.swift */; };
+		B891AE963561138839B6F638 /* MockServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = B69AC4BBE2505A73498749E7 /* MockServices.swift */; };
+		B8BD0F4C89C6E64697E02398 /* LiveActivityService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C81BC6FCAF107E684E949719 /* LiveActivityService.swift */; };
+		B9AF3280F83546BB973D96F7 /* GlucoseEntryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD9644E9C1538EE46261095C /* GlucoseEntryView.swift */; };
+		BC1647E118ABBF26E850D0C3 /* AchievementModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08560477FD5D898E5FB09F4F /* AchievementModelTests.swift */; };
+		BE56508CCD157FD892D2039D /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFDCC6A3E12D841C02C3C278 /* SettingsView.swift */; };
+		C2905717E1331D23013345D7 /* FastingActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52ACC9D60355B234FCC86FA5 /* FastingActivityAttributes.swift */; };
+		C29C207EDB231BAD238FCCBB /* InsightCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACFDE6BBBE79DE54A9A8E9FF /* InsightCardView.swift */; };
+		C4E361D0074BDB7CB3ED5ADD /* GlucoseViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31E137E207B36E2B2CBB54F6 /* GlucoseViewModel.swift */; };
+		C554A0C8180C1F4E1381FFB8 /* GlucoseStatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C77C8D770BD912F1B31E4FC /* GlucoseStatsView.swift */; };
+		C70A08E567CDB03EA32AA19C /* SharedConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A5AC739A8BD9B10F59E63F9 /* SharedConstants.swift */; };
+		CCBBF254B6CBC3FA571199CE /* FastingRecordRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 821571281BE1C0227FE02BE7 /* FastingRecordRow.swift */; };
+		CDDD6598CC47E7D4D726A79C /* WidgetDesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9848F7D978FCFA8FF1F6911B /* WidgetDesignSystem.swift */; };
+		D21126600BB41C2E52A1B643 /* UnifiedGlucoseChartConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9A8A6A3C16CC1FAD278503A /* UnifiedGlucoseChartConfig.swift */; };
+		D4D27283F12C364BAF171D82 /* TimerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 223DFA9D30AE2A9C96D9B85E /* TimerView.swift */; };
+		D5100F5291239B46D2871B28 /* KeychainServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F6FAA4D9BA8CC78741D46AD /* KeychainServiceTests.swift */; };
+		D5ED8D103C1FB742B86DBF4C /* UnifiedGlucoseProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 34DC4D516BFB981C55119F7F /* UnifiedGlucoseProvider.swift */; };
+		D6762C01FB2B46B9E4B15DA2 /* FastingPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C4C474DA5BA1B34E5879663 /* FastingPlan.swift */; };
+		D78D3BA63AC2803CA25E8F5A /* MealResponseScore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF8BA2CC1AC6650F3E30197B /* MealResponseScore.swift */; };
+		D8C07E07AE369F9DD8E8D8C4 /* GlucoseTrendTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4968A38602F5F2139DBBA83D /* GlucoseTrendTests.swift */; };
+		D90052CCF58847A0571A0CA4 /* MealLogView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E58A687B54BDA08A999E677D /* MealLogView.swift */; };
+		D9E9CFA3C1CA556EBD0A182B /* InputValidator.swift in Sources */ = {isa = PBXBuildFile; fileRef = E59E1994F680CD9EAD08BBC7 /* InputValidator.swift */; };
+		DB4AC97482735379A6E5C71B /* WidgetDesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9848F7D978FCFA8FF1F6911B /* WidgetDesignSystem.swift */; };
+		DBD2F4499D812486886A8E59 /* HealthInsightsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AB9E518B97FC6C814CA17A9 /* HealthInsightsView.swift */; };
+		DC161F3129FD0D73AFA483CE /* GlucoseEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2055CBCB787EB2F0B6DA9B6 /* GlucoseEntry.swift */; };
+		DC4B06AD7F8B4DB3EDACF6AE /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = E3E5BF5C921B770F5910AD0A /* PrivacyInfo.xcprivacy */; };
+		E00AD827E3A384E1E7C42234 /* FastingRecordTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC547BC6AAB9FAA0E16075C2 /* FastingRecordTests.swift */; };
+		E093D8E1B2808346F07965C8 /* String+.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6146D9A6485B160967A055B /* String+.swift */; };
+		E119F9630B0BC0FBB0A3F37E /* SettingsPremiumSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 463630F436D9BD8E7A366471 /* SettingsPremiumSection.swift */; };
+		E35EE45EEFDA263A5AA6F728 /* FastingTimerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52A79EEEFD6862B7BFCE3521 /* FastingTimerViewModel.swift */; };
+		E3812BF405A38190B62F1999 /* LockScreenWidgetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15B6742D0F93B9137EF437B2 /* LockScreenWidgetView.swift */; };
+		E58C5B54D5965CA8CDA71F9B /* InsightsCarouselView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58E5C7604D0C956187B248BF /* InsightsCarouselView.swift */; };
+		E5B056E392BBD996C5BF16A9 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = C8F04FEE3005ADF9B15F000B /* Localizable.strings */; };
+		E63750D14864A17A059F544D /* DexcomConnectView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D033C5DDEA5C73C43AA7893D /* DexcomConnectView.swift */; };
+		E7F84F9953035158EAC514B2 /* ExerciseLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6AAD2A387630946FC28CE95 /* ExerciseLog.swift */; };
+		E8E60B77A83E7F82D2A01193 /* LockScreenWidgetProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28AF353A8C1E4A51461A4C9D /* LockScreenWidgetProvider.swift */; };
+		E94FC8ACEDF50620E8FB3061 /* PremiumBadgeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B219CF78B7E733CD792572F /* PremiumBadgeView.swift */; };
+		EBA557A658D173ED2B0F2D9A /* StoreKitService.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDCF6D4482666FBF8E6090DD /* StoreKitService.swift */; };
+		EC5C7FE26C03FFB1E6D92109 /* NetworkRetry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3407D3F6050DC2C3B9FC4BC7 /* NetworkRetry.swift */; };
+		EC6BED176CFE30787991697F /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A0846CD1409DC722FC9C7F3 /* CalendarView.swift */; };
+		EEFD0467FFF7EEC41A673428 /* InputValidatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 485133C6E3D1F7C33620EF58 /* InputValidatorTests.swift */; };
+		F1F46D428DEBBA9ED177E8F0 /* FastingActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52ACC9D60355B234FCC86FA5 /* FastingActivityAttributes.swift */; };
+		F3284F33E9170047A5F9E06C /* FastingTimerWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = DDE9F97B5AFA095CF72D91A8 /* FastingTimerWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		F42021319542A0F8EE429FE1 /* FastingTimerWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12EFEB395EF29D39429802D3 /* FastingTimerWidgetBundle.swift */; };
+		F5A9365FE6F9983635212E47 /* InsightsViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84D3F6F0B607AE15F3A185C6 /* InsightsViewModelTests.swift */; };
+		F6E112506A1FA93C0E787D79 /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A912AC34C605B3B1E31DE429 /* HistoryView.swift */; };
+		FA9D596D64170CABF12E3178 /* SharedConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A5AC739A8BD9B10F59E63F9 /* SharedConstants.swift */; };
+		FD7BD65D140825109FECE0FD /* TimerControlButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4914C8424802FCBAD396606 /* TimerControlButton.swift */; };
+		FE556BC523E4F1F9187EAB28 /* NotificationServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3B418414AA9C86E48A3F90C /* NotificationServiceTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		2DDFC0418DC3B8EE02C43DC1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 58F96D7C4C639D3774029B3B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DEECDAE29CB3A46D83EBAF94;
+			remoteInfo = FastingTimer;
+		};
+		5779F2F80C6E366B12AAF73B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 58F96D7C4C639D3774029B3B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 66797244ABDDC72B2C2D2200;
+			remoteInfo = FastingTimerWidget;
+		};
+		B87071D4DEA24A7CD841ADBA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 58F96D7C4C639D3774029B3B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B4190FAB221B7EAF0CA72B66;
+			remoteInfo = FastingTimerWatch;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		3D88A08E592BBBB59F6232A5 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				F3284F33E9170047A5F9E06C /* FastingTimerWatch.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		835AD99E7E94A89A145112FF /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				68B44F348EE855516EE4B16F /* FastingTimerWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		08560477FD5D898E5FB09F4F /* AchievementModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementModelTests.swift; sourceTree = "<group>"; };
+		093697ED21661A82E2B0C4E6 /* AchievementsViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementsViewModelTests.swift; sourceTree = "<group>"; };
+		0AB9E518B97FC6C814CA17A9 /* HealthInsightsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthInsightsView.swift; sourceTree = "<group>"; };
+		0D7082000B64D4DDBB87DF8A /* Date+.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Date+.swift"; sourceTree = "<group>"; };
+		0DFAF786C6FBE35E48D67C83 /* HistoryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryViewModel.swift; sourceTree = "<group>"; };
+		112F39D34D6D28BBA4BC0E29 /* GlucoseAnalyticsEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlucoseAnalyticsEngineTests.swift; sourceTree = "<group>"; };
+		12EFEB395EF29D39429802D3 /* FastingTimerWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FastingTimerWidgetBundle.swift; sourceTree = "<group>"; };
+		15B6742D0F93B9137EF437B2 /* LockScreenWidgetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LockScreenWidgetView.swift; sourceTree = "<group>"; };
+		173DF7792E550D2D9E0E7BE4 /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
+		1AFEF34CC4271435254BA0D9 /* GlucoseAnalyticsEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlucoseAnalyticsEngine.swift; sourceTree = "<group>"; };
+		1C77C8D770BD912F1B31E4FC /* GlucoseStatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlucoseStatsView.swift; sourceTree = "<group>"; };
+		1D7E473F215EA926505EA10E /* KeychainService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainService.swift; sourceTree = "<group>"; };
+		1D8DF5B0046129776CF7AC4E /* DexcomServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DexcomServiceTests.swift; sourceTree = "<group>"; };
+		1FD16FC1448EE884BCBF10A0 /* MealResponseScoreView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MealResponseScoreView.swift; sourceTree = "<group>"; };
+		223DFA9D30AE2A9C96D9B85E /* TimerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerView.swift; sourceTree = "<group>"; };
+		2812A044AB9E4C4CB6046851 /* AppInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppInfo.swift; sourceTree = "<group>"; };
+		28AF353A8C1E4A51461A4C9D /* LockScreenWidgetProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LockScreenWidgetProvider.swift; sourceTree = "<group>"; };
+		295CEA9B47013C9982A079F5 /* FastingStageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FastingStageView.swift; sourceTree = "<group>"; };
+		2A5AC739A8BD9B10F59E63F9 /* SharedConstants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedConstants.swift; sourceTree = "<group>"; };
+		2C43A439C8124F7727DFD674 /* WatchTimerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchTimerView.swift; sourceTree = "<group>"; };
+		2D296C2165CCCD05D7119E23 /* MealLog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MealLog.swift; sourceTree = "<group>"; };
+		31E137E207B36E2B2CBB54F6 /* GlucoseViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlucoseViewModel.swift; sourceTree = "<group>"; };
+		33786A66D619FE064E70BC06 /* SplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashView.swift; sourceTree = "<group>"; };
+		3407D3F6050DC2C3B9FC4BC7 /* NetworkRetry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkRetry.swift; sourceTree = "<group>"; };
+		34DC4D516BFB981C55119F7F /* UnifiedGlucoseProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UnifiedGlucoseProvider.swift; sourceTree = "<group>"; };
+		3A7A7746E2C96DB2D612D065 /* ko */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ko; path = ko.lproj/Localizable.strings; sourceTree = "<group>"; };
+		3F4666E1A9BBE653F424A9D6 /* HealthKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = HealthKit.framework; path = System/Library/Frameworks/HealthKit.framework; sourceTree = SDKROOT; };
+		3F6FAA4D9BA8CC78741D46AD /* KeychainServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainServiceTests.swift; sourceTree = "<group>"; };
+		446A6C16BA93314EF7979B56 /* HealthKitGlucoseTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthKitGlucoseTests.swift; sourceTree = "<group>"; };
+		463630F436D9BD8E7A366471 /* SettingsPremiumSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsPremiumSection.swift; sourceTree = "<group>"; };
+		46D0B6DED1A2B83C6E453E0D /* SchemaV1.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SchemaV1.swift; sourceTree = "<group>"; };
+		485133C6E3D1F7C33620EF58 /* InputValidatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InputValidatorTests.swift; sourceTree = "<group>"; };
+		4854C966758CE6DBB3DA17D7 /* FastingTimerWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FastingTimerWatchApp.swift; sourceTree = "<group>"; };
+		4968A38602F5F2139DBBA83D /* GlucoseTrendTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlucoseTrendTests.swift; sourceTree = "<group>"; };
+		4C87D3228B47AAC538671D8C /* NetworkMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkMonitor.swift; sourceTree = "<group>"; };
+		507FA24C88AEB68F07AA47BA /* SubscriptionViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionViewModel.swift; sourceTree = "<group>"; };
+		52A79EEEFD6862B7BFCE3521 /* FastingTimerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FastingTimerViewModel.swift; sourceTree = "<group>"; };
+		52ACC9D60355B234FCC86FA5 /* FastingActivityAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FastingActivityAttributes.swift; sourceTree = "<group>"; };
+		5424845C9FDFECC04BBAEA61 /* Achievement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Achievement.swift; sourceTree = "<group>"; };
+		54F9F9E966D36929F79116C4 /* FastingTimerTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = FastingTimerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		551A59A8B5A51FFDC110744B /* Color+.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+.swift"; sourceTree = "<group>"; };
+		573DCF238FB8C5D00522A146 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		58E5C7604D0C956187B248BF /* InsightsCarouselView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InsightsCarouselView.swift; sourceTree = "<group>"; };
+		5C084C3A6197F648876166E0 /* FastingTimerViewModelMockTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FastingTimerViewModelMockTests.swift; sourceTree = "<group>"; };
+		5EE7838F92583B0A78D545DF /* InsightsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InsightsViewModel.swift; sourceTree = "<group>"; };
+		66F284C0ECD54F19BE84E56B /* Configuration.storekit */ = {isa = PBXFileReference; path = Configuration.storekit; sourceTree = "<group>"; };
+		670FBE86A2D070A5C01346FC /* ScreenshotSeeder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenshotSeeder.swift; sourceTree = "<group>"; };
+		684DF0D8753080E33DBAC0DA /* FastingTimerWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = FastingTimerWidget.entitlements; sourceTree = "<group>"; };
+		68FB8CB4F1AAB0D2686F0C82 /* OnboardingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingViewModel.swift; sourceTree = "<group>"; };
+		6B219CF78B7E733CD792572F /* PremiumBadgeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PremiumBadgeView.swift; sourceTree = "<group>"; };
+		6CD0F64DE3230562D6918C89 /* OnboardingViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingViewModelTests.swift; sourceTree = "<group>"; };
+		6D3471E4218137DC42BC80FB /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		74347EA00414270FB569970B /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTabView.swift; sourceTree = "<group>"; };
+		77B33A218AF80E07B589636B /* Values.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Values.swift; sourceTree = "<group>"; };
+		7A0846CD1409DC722FC9C7F3 /* CalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarView.swift; sourceTree = "<group>"; };
+		7AFD0BA6ACD610A73C563D57 /* HealthKitService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthKitService.swift; sourceTree = "<group>"; };
+		7B24D2B2FCDB2F0B0F2F6EE6 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		7B60AB7E2CD49F311B895527 /* HealthKitServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthKitServiceTests.swift; sourceTree = "<group>"; };
+		7D62419FE978C3EE0A05A057 /* FastingTimerWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = FastingTimerWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		7F976E9C9202811E5E3A29DC /* HomeWidgetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeWidgetView.swift; sourceTree = "<group>"; };
+		7F9E148A25A83B739DDB6055 /* ServiceProtocols.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServiceProtocols.swift; sourceTree = "<group>"; };
+		7FA91D393A6EBA590AF20A2C /* GlucoseOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlucoseOverlayView.swift; sourceTree = "<group>"; };
+		7FEC78356FD9E463E2B93054 /* MetricKitService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetricKitService.swift; sourceTree = "<group>"; };
+		821571281BE1C0227FE02BE7 /* FastingRecordRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FastingRecordRow.swift; sourceTree = "<group>"; };
+		83F83C1555578404AD275E93 /* WeightInsightContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeightInsightContent.swift; sourceTree = "<group>"; };
+		84D3F6F0B607AE15F3A185C6 /* InsightsViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InsightsViewModelTests.swift; sourceTree = "<group>"; };
+		87F521ED403725DA038901A7 /* AchievementsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementsViewModel.swift; sourceTree = "<group>"; };
+		8898AE223331EDD2050D67D5 /* FastingStage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FastingStage.swift; sourceTree = "<group>"; };
+		88D96D1A7214C1DB62DFA50B /* FastingPlanTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FastingPlanTests.swift; sourceTree = "<group>"; };
+		8B18D758B2FA9F7ECD1C2982 /* StatChartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatChartView.swift; sourceTree = "<group>"; };
+		90AA78250DC2043D442FDF9B /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		915358801364ED0960FE3FE9 /* StatisticsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsViewModel.swift; sourceTree = "<group>"; };
+		92495F906E92F6FB69594694 /* TimerGlucoseBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerGlucoseBadge.swift; sourceTree = "<group>"; };
+		96795B423C274E941B560D71 /* HomeWidgetProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeWidgetProvider.swift; sourceTree = "<group>"; };
+		970AE660933F345823B0C2C3 /* TimeInterval+.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TimeInterval+.swift"; sourceTree = "<group>"; };
+		9711CE36B88A2A0B78A6312B /* GlucoseLogDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlucoseLogDashboardView.swift; sourceTree = "<group>"; };
+		9848F7D978FCFA8FF1F6911B /* WidgetDesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetDesignSystem.swift; sourceTree = "<group>"; };
+		99DE51A0081F7D1D19458F30 /* PlanSelectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanSelectionView.swift; sourceTree = "<group>"; };
+		9C4B2F841D1E4DDB073F8D7C /* DevConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DevConfiguration.swift; sourceTree = "<group>"; };
+		9C4C474DA5BA1B34E5879663 /* FastingPlan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FastingPlan.swift; sourceTree = "<group>"; };
+		9C908982C3B9C108A75A885E /* HapticService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticService.swift; sourceTree = "<group>"; };
+		9F3708054D6739825AC0531B /* WatchSessionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchSessionService.swift; sourceTree = "<group>"; };
+		A220BAA7C23B4F1BF541D5FF /* Strings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Strings.swift; sourceTree = "<group>"; };
+		A3A90D6728F3D9961D02ABAB /* AchievementsGridView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementsGridView.swift; sourceTree = "<group>"; };
+		A3B418414AA9C86E48A3F90C /* NotificationServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationServiceTests.swift; sourceTree = "<group>"; };
+		A4248AB4A1FA7942EA644EBE /* StoreKitServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreKitServiceTests.swift; sourceTree = "<group>"; };
+		A4914C8424802FCBAD396606 /* TimerControlButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerControlButton.swift; sourceTree = "<group>"; };
+		A912AC34C605B3B1E31DE429 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		AA7ECD7E7E7D19F5B516ED33 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		ACFDE6BBBE79DE54A9A8E9FF /* InsightCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InsightCardView.swift; sourceTree = "<group>"; };
+		B2055CBCB787EB2F0B6DA9B6 /* GlucoseEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlucoseEntry.swift; sourceTree = "<group>"; };
+		B318863A02BE76277ECEEFCA /* ExerciseLogView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseLogView.swift; sourceTree = "<group>"; };
+		B3E0AABFB38CBC1C4514AC94 /* AchievementCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AchievementCardView.swift; sourceTree = "<group>"; };
+		B5319E5E056761C90AFBB5C6 /* DevToolsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DevToolsView.swift; sourceTree = "<group>"; };
+		B53601BDB1A0DF427E3C8281 /* GlucoseReading.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlucoseReading.swift; sourceTree = "<group>"; };
+		B5C68EA22FF5213DC64ACE41 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		B690314342F8C32E87AD1DE1 /* FastingLiveActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FastingLiveActivity.swift; sourceTree = "<group>"; };
+		B69AC4BBE2505A73498749E7 /* MockServices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockServices.swift; sourceTree = "<group>"; };
+		B6AAD2A387630946FC28CE95 /* ExerciseLog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseLog.swift; sourceTree = "<group>"; };
+		BACFA36ACB3612BA10A20396 /* WatchConnectivityService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchConnectivityService.swift; sourceTree = "<group>"; };
+		BC0E90EDB104B1ED7EAAFDC1 /* StatisticsViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsViewModelTests.swift; sourceTree = "<group>"; };
+		BCFB9851479F680C9D848118 /* SubscriptionViewModelMockTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubscriptionViewModelMockTests.swift; sourceTree = "<group>"; };
+		BDA909140C8F7FF61993F71C /* DexcomService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DexcomService.swift; sourceTree = "<group>"; };
+		BDF86297E08EBBADC789DCE7 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BF8BA2CC1AC6650F3E30197B /* MealResponseScore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MealResponseScore.swift; sourceTree = "<group>"; };
+		BFA4E3E2B66F7AD593F85BE9 /* FastingTimer.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = FastingTimer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C4B465A0852E20E0929FF7FA /* WatchConnectivityServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchConnectivityServiceTests.swift; sourceTree = "<group>"; };
+		C61DDFDA8B4797EA3C45EF5F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		C64E87502E212AA8E63378D0 /* DesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem.swift; sourceTree = "<group>"; };
+		C748D28A7FA741371982FA8A /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		C81BC6FCAF107E684E949719 /* LiveActivityService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveActivityService.swift; sourceTree = "<group>"; };
+		CA7E9C57F8D83955C1017088 /* GlucoseInsightContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlucoseInsightContent.swift; sourceTree = "<group>"; };
+		CB01B421389681F6047C5BFB /* FeatureFlags.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeatureFlags.swift; sourceTree = "<group>"; };
+		CB865DAA0EA73FBB872442D0 /* WeeklyInsightsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeeklyInsightsView.swift; sourceTree = "<group>"; };
+		CC08BCC6CBC1C5B51EFED0E5 /* PricingOptionButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PricingOptionButton.swift; sourceTree = "<group>"; };
+		CC2157883F5ABA9948B220F4 /* GlucoseReadingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlucoseReadingTests.swift; sourceTree = "<group>"; };
+		CC6397B50769DA7E4DA1692A /* FastingTimerViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FastingTimerViewModelTests.swift; sourceTree = "<group>"; };
+		CD27EE5B709FE255C0AF2E98 /* NotificationPermissionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationPermissionView.swift; sourceTree = "<group>"; };
+		CD9644E9C1538EE46261095C /* GlucoseEntryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlucoseEntryView.swift; sourceTree = "<group>"; };
+		D033C5DDEA5C73C43AA7893D /* DexcomConnectView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DexcomConnectView.swift; sourceTree = "<group>"; };
+		D267A53946DAF3A25DC93C87 /* NetworkRetryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkRetryTests.swift; sourceTree = "<group>"; };
+		D35FDFCD3C8928FD75C9C4D2 /* FastingTimerMigrationPlan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FastingTimerMigrationPlan.swift; sourceTree = "<group>"; };
+		D70D59C3FCFB5C9F18855291 /* FastingTimerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FastingTimerApp.swift; sourceTree = "<group>"; };
+		D8BA1732604322E48468CCE6 /* GlucoseViewModelMockTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlucoseViewModelMockTests.swift; sourceTree = "<group>"; };
+		DC54B177D5BEA344560A7991 /* UnifiedGlucoseChartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UnifiedGlucoseChartView.swift; sourceTree = "<group>"; };
+		DD77DC187E2530D646979356 /* LiveActivityServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveActivityServiceTests.swift; sourceTree = "<group>"; };
+		DDCF6D4482666FBF8E6090DD /* StoreKitService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreKitService.swift; sourceTree = "<group>"; };
+		DDE9F97B5AFA095CF72D91A8 /* FastingTimerWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FastingTimerWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DED94E578ADF053ADE7C7E1E /* HistoryViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryViewModelTests.swift; sourceTree = "<group>"; };
+		DF25D303CB104A5631CBACAB /* CircularProgressView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircularProgressView.swift; sourceTree = "<group>"; };
+		DFDCC6A3E12D841C02C3C278 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		E09092D4433B109A84C579C2 /* GlucoseEvent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlucoseEvent.swift; sourceTree = "<group>"; };
+		E1F8672E45E4730678CDECDD /* PlanSelectorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlanSelectorView.swift; sourceTree = "<group>"; };
+		E3E5BF5C921B770F5910AD0A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		E58A687B54BDA08A999E677D /* MealLogView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MealLogView.swift; sourceTree = "<group>"; };
+		E59E1994F680CD9EAD08BBC7 /* InputValidator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InputValidator.swift; sourceTree = "<group>"; };
+		E7E77F740AD628203D5A88A2 /* FastingTimer.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = FastingTimer.entitlements; sourceTree = "<group>"; };
+		E8FB9C3B85F63BB6492B16EF /* FastingRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FastingRecord.swift; sourceTree = "<group>"; };
+		EBCC909204AA8F9E06B0E47F /* FastingStateTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FastingStateTests.swift; sourceTree = "<group>"; };
+		EEA8138EDEF7EFBBD4847C3B /* GlucoseTrendChartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlucoseTrendChartView.swift; sourceTree = "<group>"; };
+		F6146D9A6485B160967A055B /* String+.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "String+.swift"; sourceTree = "<group>"; };
+		F856A5D4E285340ABF281DEB /* ko */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ko; path = ko.lproj/Localizable.strings; sourceTree = "<group>"; };
+		F9A8A6A3C16CC1FAD278503A /* UnifiedGlucoseChartConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UnifiedGlucoseChartConfig.swift; sourceTree = "<group>"; };
+		F9E338DDB4CE6C9461910050 /* StatisticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatisticsView.swift; sourceTree = "<group>"; };
+		FB38646F7D8F8C235463A6B2 /* FastingState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FastingState.swift; sourceTree = "<group>"; };
+		FC547BC6AAB9FAA0E16075C2 /* FastingRecordTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FastingRecordTests.swift; sourceTree = "<group>"; };
+		FEF018D24A972A435EC43804 /* GlucoseViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlucoseViewModelTests.swift; sourceTree = "<group>"; };
+		FF2ABE7FC9ACEF8352097226 /* ko */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ko; path = ko.lproj/Localizable.strings; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		EE6D6D3591C63C47A5EB4F4B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5BFC4BC49A0E233FD118344D /* HealthKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		217047C0157E35DC0ABE08A9 /* Paywall */ = {
+			isa = PBXGroup;
+			children = (
+				173DF7792E550D2D9E0E7BE4 /* PaywallView.swift */,
+				CC08BCC6CBC1C5B51EFED0E5 /* PricingOptionButton.swift */,
+			);
+			path = Paywall;
+			sourceTree = "<group>";
+		};
+		27D0EAFC33B9F2FC49D1CCDF /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BFA4E3E2B66F7AD593F85BE9 /* FastingTimer.app */,
+				54F9F9E966D36929F79116C4 /* FastingTimerTests.xctest */,
+				DDE9F97B5AFA095CF72D91A8 /* FastingTimerWatch.app */,
+				7D62419FE978C3EE0A05A057 /* FastingTimerWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2F76F21C5F9199077DD626BE /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				87F521ED403725DA038901A7 /* AchievementsViewModel.swift */,
+				52A79EEEFD6862B7BFCE3521 /* FastingTimerViewModel.swift */,
+				31E137E207B36E2B2CBB54F6 /* GlucoseViewModel.swift */,
+				0DFAF786C6FBE35E48D67C83 /* HistoryViewModel.swift */,
+				5EE7838F92583B0A78D545DF /* InsightsViewModel.swift */,
+				68FB8CB4F1AAB0D2686F0C82 /* OnboardingViewModel.swift */,
+				915358801364ED0960FE3FE9 /* StatisticsViewModel.swift */,
+				507FA24C88AEB68F07AA47BA /* SubscriptionViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		327A996D3900C1A14239F53D /* FastingTimer */ = {
+			isa = PBXGroup;
+			children = (
+				9C607FDD30775A8BF49AFFD7 /* Analytics */,
+				62A5D43447B44AE63DD8A262 /* App */,
+				77CCB56BCA2D5AFCD7339E7C /* Constants */,
+				E020C3302AAB351C48128AD9 /* DesignSystem */,
+				88DC626B9A3BB4E3CE125862 /* DevTools */,
+				B33B2F0959F77A7BB8F1ADD5 /* Extensions */,
+				510B738E6995D9D8AD388CDB /* Localization */,
+				BBDFFF98FB05877ED7FA791E /* Models */,
+				BF66E4C02A20A67166389F8A /* Protocols */,
+				5D5363457501068D0F62A607 /* Services */,
+				2F76F21C5F9199077DD626BE /* ViewModels */,
+				9918653DCF7A08117293FF81 /* Views */,
+				AA7ECD7E7E7D19F5B516ED33 /* Assets.xcassets */,
+				66F284C0ECD54F19BE84E56B /* Configuration.storekit */,
+				E7E77F740AD628203D5A88A2 /* FastingTimer.entitlements */,
+				E3E5BF5C921B770F5910AD0A /* PrivacyInfo.xcprivacy */,
+			);
+			path = FastingTimer;
+			sourceTree = "<group>";
+		};
+		37E500F522E1B7E2409A3B28 /* FastingTimerWatch */ = {
+			isa = PBXGroup;
+			children = (
+				A73238CECF0387549B9B63AE /* App */,
+				44901FE2D9F6D159173AB87E /* Localization */,
+				6FB07B79CE6AFB256DF72DF7 /* Services */,
+				8542692DC5CDC2C3A15B1CE4 /* Views */,
+				BDF86297E08EBBADC789DCE7 /* Assets.xcassets */,
+			);
+			path = FastingTimerWatch;
+			sourceTree = "<group>";
+		};
+		44901FE2D9F6D159173AB87E /* Localization */ = {
+			isa = PBXGroup;
+			children = (
+				C8F04FEE3005ADF9B15F000B /* Localizable.strings */,
+			);
+			path = Localization;
+			sourceTree = "<group>";
+		};
+		44939F3DBCAEB49D3D85E571 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				7F976E9C9202811E5E3A29DC /* HomeWidgetView.swift */,
+				15B6742D0F93B9137EF437B2 /* LockScreenWidgetView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		510B738E6995D9D8AD388CDB /* Localization */ = {
+			isa = PBXGroup;
+			children = (
+				C092B161CDAFEFA075D35AFF /* Localizable.strings */,
+			);
+			path = Localization;
+			sourceTree = "<group>";
+		};
+		5D5363457501068D0F62A607 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				BDA909140C8F7FF61993F71C /* DexcomService.swift */,
+				9C908982C3B9C108A75A885E /* HapticService.swift */,
+				7AFD0BA6ACD610A73C563D57 /* HealthKitService.swift */,
+				1D7E473F215EA926505EA10E /* KeychainService.swift */,
+				C81BC6FCAF107E684E949719 /* LiveActivityService.swift */,
+				7FEC78356FD9E463E2B93054 /* MetricKitService.swift */,
+				4C87D3228B47AAC538671D8C /* NetworkMonitor.swift */,
+				3407D3F6050DC2C3B9FC4BC7 /* NetworkRetry.swift */,
+				90AA78250DC2043D442FDF9B /* NotificationService.swift */,
+				DDCF6D4482666FBF8E6090DD /* StoreKitService.swift */,
+				BACFA36ACB3612BA10A20396 /* WatchConnectivityService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		62A5D43447B44AE63DD8A262 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				573DCF238FB8C5D00522A146 /* AppDelegate.swift */,
+				D70D59C3FCFB5C9F18855291 /* FastingTimerApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		68B42D3E3BE189A95818DDAA /* History */ = {
+			isa = PBXGroup;
+			children = (
+				7A0846CD1409DC722FC9C7F3 /* CalendarView.swift */,
+				821571281BE1C0227FE02BE7 /* FastingRecordRow.swift */,
+				A912AC34C605B3B1E31DE429 /* HistoryView.swift */,
+			);
+			path = History;
+			sourceTree = "<group>";
+		};
+		6F5E6C9B3C332DF571EB2BBF /* Localization */ = {
+			isa = PBXGroup;
+			children = (
+				ADFB56F2C3179C142A214DFA /* Localizable.strings */,
+			);
+			path = Localization;
+			sourceTree = "<group>";
+		};
+		6FB07B79CE6AFB256DF72DF7 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				9F3708054D6739825AC0531B /* WatchSessionService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		723F2567995DAC4075B7642E /* Glucose */ = {
+			isa = PBXGroup;
+			children = (
+				D033C5DDEA5C73C43AA7893D /* DexcomConnectView.swift */,
+				B318863A02BE76277ECEEFCA /* ExerciseLogView.swift */,
+				CD9644E9C1538EE46261095C /* GlucoseEntryView.swift */,
+				9711CE36B88A2A0B78A6312B /* GlucoseLogDashboardView.swift */,
+				7FA91D393A6EBA590AF20A2C /* GlucoseOverlayView.swift */,
+				1C77C8D770BD912F1B31E4FC /* GlucoseStatsView.swift */,
+				EEA8138EDEF7EFBBD4847C3B /* GlucoseTrendChartView.swift */,
+				E58A687B54BDA08A999E677D /* MealLogView.swift */,
+				1FD16FC1448EE884BCBF10A0 /* MealResponseScoreView.swift */,
+				F9A8A6A3C16CC1FAD278503A /* UnifiedGlucoseChartConfig.swift */,
+				DC54B177D5BEA344560A7991 /* UnifiedGlucoseChartView.swift */,
+				CB865DAA0EA73FBB872442D0 /* WeeklyInsightsView.swift */,
+			);
+			path = Glucose;
+			sourceTree = "<group>";
+		};
+		77CCB56BCA2D5AFCD7339E7C /* Constants */ = {
+			isa = PBXGroup;
+			children = (
+				2812A044AB9E4C4CB6046851 /* AppInfo.swift */,
+				CB01B421389681F6047C5BFB /* FeatureFlags.swift */,
+				A220BAA7C23B4F1BF541D5FF /* Strings.swift */,
+				77B33A218AF80E07B589636B /* Values.swift */,
+			);
+			path = Constants;
+			sourceTree = "<group>";
+		};
+		78C416940B14DA28FFADB9A3 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				CD27EE5B709FE255C0AF2E98 /* NotificationPermissionView.swift */,
+				B5C68EA22FF5213DC64ACE41 /* OnboardingView.swift */,
+				99DE51A0081F7D1D19458F30 /* PlanSelectionView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		7DEABD82545350AE53D37E98 /* LiveActivity */ = {
+			isa = PBXGroup;
+			children = (
+				B690314342F8C32E87AD1DE1 /* FastingLiveActivity.swift */,
+			);
+			path = LiveActivity;
+			sourceTree = "<group>";
+		};
+		8542692DC5CDC2C3A15B1CE4 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				2C43A439C8124F7727DFD674 /* WatchTimerView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		880AE64E8FFBCABEDAE16CD5 /* Insights */ = {
+			isa = PBXGroup;
+			children = (
+				ACFDE6BBBE79DE54A9A8E9FF /* InsightCardView.swift */,
+				58E5C7604D0C956187B248BF /* InsightsCarouselView.swift */,
+			);
+			path = Insights;
+			sourceTree = "<group>";
+		};
+		88DC626B9A3BB4E3CE125862 /* DevTools */ = {
+			isa = PBXGroup;
+			children = (
+				9C4B2F841D1E4DDB073F8D7C /* DevConfiguration.swift */,
+				B5319E5E056761C90AFBB5C6 /* DevToolsView.swift */,
+				670FBE86A2D070A5C01346FC /* ScreenshotSeeder.swift */,
+			);
+			path = DevTools;
+			sourceTree = "<group>";
+		};
+		8EE6CA50B1A0BF97FB92AEF7 /* Migration */ = {
+			isa = PBXGroup;
+			children = (
+				D35FDFCD3C8928FD75C9C4D2 /* FastingTimerMigrationPlan.swift */,
+				46D0B6DED1A2B83C6E453E0D /* SchemaV1.swift */,
+			);
+			path = Migration;
+			sourceTree = "<group>";
+		};
+		96AC043A0568FD73F37AC7D2 = {
+			isa = PBXGroup;
+			children = (
+				327A996D3900C1A14239F53D /* FastingTimer */,
+				E90DE5063DADD5B7D39457A4 /* FastingTimerTests */,
+				37E500F522E1B7E2409A3B28 /* FastingTimerWatch */,
+				BF3FBBA8F4CB0178019CB18D /* FastingTimerWidget */,
+				9BA3EAB030CF4EC4BBC97900 /* Shared */,
+				AB6FC4EF7BDD3738DE5568C8 /* Frameworks */,
+				27D0EAFC33B9F2FC49D1CCDF /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9918653DCF7A08117293FF81 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				E7CA394D7B797AD7729540FC /* Achievements */,
+				9B537139CAEF456E33509D10 /* Common */,
+				723F2567995DAC4075B7642E /* Glucose */,
+				68B42D3E3BE189A95818DDAA /* History */,
+				880AE64E8FFBCABEDAE16CD5 /* Insights */,
+				78C416940B14DA28FFADB9A3 /* Onboarding */,
+				217047C0157E35DC0ABE08A9 /* Paywall */,
+				C74E77A3307B8E44BE0813BA /* Settings */,
+				C6B88CBDD8A48B924D0399DA /* Statistics */,
+				F96ECA8939E64B6FBD8F9A19 /* Timer */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		9B537139CAEF456E33509D10 /* Common */ = {
+			isa = PBXGroup;
+			children = (
+				6B219CF78B7E733CD792572F /* PremiumBadgeView.swift */,
+				74347EA00414270FB569970B /* RootTabView.swift */,
+				33786A66D619FE064E70BC06 /* SplashView.swift */,
+			);
+			path = Common;
+			sourceTree = "<group>";
+		};
+		9BA3EAB030CF4EC4BBC97900 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				52ACC9D60355B234FCC86FA5 /* FastingActivityAttributes.swift */,
+				FB38646F7D8F8C235463A6B2 /* FastingState.swift */,
+				2A5AC739A8BD9B10F59E63F9 /* SharedConstants.swift */,
+				9848F7D978FCFA8FF1F6911B /* WidgetDesignSystem.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		9C541C2C24136908C901484B /* Mocks */ = {
+			isa = PBXGroup;
+			children = (
+				B69AC4BBE2505A73498749E7 /* MockServices.swift */,
+			);
+			path = Mocks;
+			sourceTree = "<group>";
+		};
+		9C607FDD30775A8BF49AFFD7 /* Analytics */ = {
+			isa = PBXGroup;
+			children = (
+				1AFEF34CC4271435254BA0D9 /* GlucoseAnalyticsEngine.swift */,
+				34DC4D516BFB981C55119F7F /* UnifiedGlucoseProvider.swift */,
+			);
+			path = Analytics;
+			sourceTree = "<group>";
+		};
+		9C68E937C05F0B4BD947ED35 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				112F39D34D6D28BBA4BC0E29 /* GlucoseAnalyticsEngineTests.swift */,
+				485133C6E3D1F7C33620EF58 /* InputValidatorTests.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		A73238CECF0387549B9B63AE /* App */ = {
+			isa = PBXGroup;
+			children = (
+				4854C966758CE6DBB3DA17D7 /* FastingTimerWatchApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		AB6FC4EF7BDD3738DE5568C8 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				3F4666E1A9BBE653F424A9D6 /* HealthKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		B31013818EE6E648FAEAAAA6 /* Providers */ = {
+			isa = PBXGroup;
+			children = (
+				96795B423C274E941B560D71 /* HomeWidgetProvider.swift */,
+				28AF353A8C1E4A51461A4C9D /* LockScreenWidgetProvider.swift */,
+			);
+			path = Providers;
+			sourceTree = "<group>";
+		};
+		B33B2F0959F77A7BB8F1ADD5 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				551A59A8B5A51FFDC110744B /* Color+.swift */,
+				0D7082000B64D4DDBB87DF8A /* Date+.swift */,
+				F6146D9A6485B160967A055B /* String+.swift */,
+				970AE660933F345823B0C2C3 /* TimeInterval+.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		BBDFFF98FB05877ED7FA791E /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				8EE6CA50B1A0BF97FB92AEF7 /* Migration */,
+				5424845C9FDFECC04BBAEA61 /* Achievement.swift */,
+				B6AAD2A387630946FC28CE95 /* ExerciseLog.swift */,
+				9C4C474DA5BA1B34E5879663 /* FastingPlan.swift */,
+				E8FB9C3B85F63BB6492B16EF /* FastingRecord.swift */,
+				8898AE223331EDD2050D67D5 /* FastingStage.swift */,
+				B2055CBCB787EB2F0B6DA9B6 /* GlucoseEntry.swift */,
+				E09092D4433B109A84C579C2 /* GlucoseEvent.swift */,
+				B53601BDB1A0DF427E3C8281 /* GlucoseReading.swift */,
+				E59E1994F680CD9EAD08BBC7 /* InputValidator.swift */,
+				2D296C2165CCCD05D7119E23 /* MealLog.swift */,
+				BF8BA2CC1AC6650F3E30197B /* MealResponseScore.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		BF3FBBA8F4CB0178019CB18D /* FastingTimerWidget */ = {
+			isa = PBXGroup;
+			children = (
+				7DEABD82545350AE53D37E98 /* LiveActivity */,
+				6F5E6C9B3C332DF571EB2BBF /* Localization */,
+				B31013818EE6E648FAEAAAA6 /* Providers */,
+				44939F3DBCAEB49D3D85E571 /* Views */,
+				684DF0D8753080E33DBAC0DA /* FastingTimerWidget.entitlements */,
+				12EFEB395EF29D39429802D3 /* FastingTimerWidgetBundle.swift */,
+				C61DDFDA8B4797EA3C45EF5F /* Info.plist */,
+			);
+			path = FastingTimerWidget;
+			sourceTree = "<group>";
+		};
+		BF66E4C02A20A67166389F8A /* Protocols */ = {
+			isa = PBXGroup;
+			children = (
+				7F9E148A25A83B739DDB6055 /* ServiceProtocols.swift */,
+			);
+			path = Protocols;
+			sourceTree = "<group>";
+		};
+		C6B88CBDD8A48B924D0399DA /* Statistics */ = {
+			isa = PBXGroup;
+			children = (
+				CA7E9C57F8D83955C1017088 /* GlucoseInsightContent.swift */,
+				0AB9E518B97FC6C814CA17A9 /* HealthInsightsView.swift */,
+				8B18D758B2FA9F7ECD1C2982 /* StatChartView.swift */,
+				F9E338DDB4CE6C9461910050 /* StatisticsView.swift */,
+				83F83C1555578404AD275E93 /* WeightInsightContent.swift */,
+			);
+			path = Statistics;
+			sourceTree = "<group>";
+		};
+		C74E77A3307B8E44BE0813BA /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				463630F436D9BD8E7A366471 /* SettingsPremiumSection.swift */,
+				DFDCC6A3E12D841C02C3C278 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		DE4724AC72BB4AADC74E1BB8 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				08560477FD5D898E5FB09F4F /* AchievementModelTests.swift */,
+				88D96D1A7214C1DB62DFA50B /* FastingPlanTests.swift */,
+				FC547BC6AAB9FAA0E16075C2 /* FastingRecordTests.swift */,
+				EBCC909204AA8F9E06B0E47F /* FastingStateTests.swift */,
+				CC2157883F5ABA9948B220F4 /* GlucoseReadingTests.swift */,
+				4968A38602F5F2139DBBA83D /* GlucoseTrendTests.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		E020C3302AAB351C48128AD9 /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				C64E87502E212AA8E63378D0 /* DesignSystem.swift */,
+			);
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
+		E7CA394D7B797AD7729540FC /* Achievements */ = {
+			isa = PBXGroup;
+			children = (
+				B3E0AABFB38CBC1C4514AC94 /* AchievementCardView.swift */,
+				A3A90D6728F3D9961D02ABAB /* AchievementsGridView.swift */,
+			);
+			path = Achievements;
+			sourceTree = "<group>";
+		};
+		E90DE5063DADD5B7D39457A4 /* FastingTimerTests */ = {
+			isa = PBXGroup;
+			children = (
+				9C541C2C24136908C901484B /* Mocks */,
+				DE4724AC72BB4AADC74E1BB8 /* Models */,
+				EC9B587DF47396F045A0BEFE /* Services */,
+				9C68E937C05F0B4BD947ED35 /* Utilities */,
+				F135F18CA30AF27791FB0EEE /* ViewModels */,
+			);
+			path = FastingTimerTests;
+			sourceTree = "<group>";
+		};
+		EC9B587DF47396F045A0BEFE /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				1D8DF5B0046129776CF7AC4E /* DexcomServiceTests.swift */,
+				446A6C16BA93314EF7979B56 /* HealthKitGlucoseTests.swift */,
+				7B60AB7E2CD49F311B895527 /* HealthKitServiceTests.swift */,
+				3F6FAA4D9BA8CC78741D46AD /* KeychainServiceTests.swift */,
+				DD77DC187E2530D646979356 /* LiveActivityServiceTests.swift */,
+				D267A53946DAF3A25DC93C87 /* NetworkRetryTests.swift */,
+				A3B418414AA9C86E48A3F90C /* NotificationServiceTests.swift */,
+				A4248AB4A1FA7942EA644EBE /* StoreKitServiceTests.swift */,
+				C4B465A0852E20E0929FF7FA /* WatchConnectivityServiceTests.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		F135F18CA30AF27791FB0EEE /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				093697ED21661A82E2B0C4E6 /* AchievementsViewModelTests.swift */,
+				5C084C3A6197F648876166E0 /* FastingTimerViewModelMockTests.swift */,
+				CC6397B50769DA7E4DA1692A /* FastingTimerViewModelTests.swift */,
+				D8BA1732604322E48468CCE6 /* GlucoseViewModelMockTests.swift */,
+				FEF018D24A972A435EC43804 /* GlucoseViewModelTests.swift */,
+				DED94E578ADF053ADE7C7E1E /* HistoryViewModelTests.swift */,
+				84D3F6F0B607AE15F3A185C6 /* InsightsViewModelTests.swift */,
+				6CD0F64DE3230562D6918C89 /* OnboardingViewModelTests.swift */,
+				BC0E90EDB104B1ED7EAAFDC1 /* StatisticsViewModelTests.swift */,
+				BCFB9851479F680C9D848118 /* SubscriptionViewModelMockTests.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		F96ECA8939E64B6FBD8F9A19 /* Timer */ = {
+			isa = PBXGroup;
+			children = (
+				DF25D303CB104A5631CBACAB /* CircularProgressView.swift */,
+				295CEA9B47013C9982A079F5 /* FastingStageView.swift */,
+				E1F8672E45E4730678CDECDD /* PlanSelectorView.swift */,
+				A4914C8424802FCBAD396606 /* TimerControlButton.swift */,
+				92495F906E92F6FB69594694 /* TimerGlucoseBadge.swift */,
+				223DFA9D30AE2A9C96D9B85E /* TimerView.swift */,
+			);
+			path = Timer;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1F919C9087F822BA3DEC98B7 /* FastingTimerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E32C81B43384515F4A788718 /* Build configuration list for PBXNativeTarget "FastingTimerTests" */;
+			buildPhases = (
+				372FDEA30FEE69583A6955DC /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8EFF5E1958127460D202D291 /* PBXTargetDependency */,
+			);
+			name = FastingTimerTests;
+			packageProductDependencies = (
+			);
+			productName = FastingTimerTests;
+			productReference = 54F9F9E966D36929F79116C4 /* FastingTimerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		66797244ABDDC72B2C2D2200 /* FastingTimerWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B2C9D00107E4E95C35756B7C /* Build configuration list for PBXNativeTarget "FastingTimerWidget" */;
+			buildPhases = (
+				CC0EE9F3FCD58E22F68A9FE0 /* Sources */,
+				1CBDDAA474C767AD23F61CEF /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FastingTimerWidget;
+			packageProductDependencies = (
+			);
+			productName = FastingTimerWidget;
+			productReference = 7D62419FE978C3EE0A05A057 /* FastingTimerWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		B4190FAB221B7EAF0CA72B66 /* FastingTimerWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E87804B2168A089C62204873 /* Build configuration list for PBXNativeTarget "FastingTimerWatch" */;
+			buildPhases = (
+				100EE3508B6237698F6B6F42 /* Sources */,
+				193B8C06EE0BAEC2B14748B1 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FastingTimerWatch;
+			packageProductDependencies = (
+			);
+			productName = FastingTimerWatch;
+			productReference = DDE9F97B5AFA095CF72D91A8 /* FastingTimerWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+		DEECDAE29CB3A46D83EBAF94 /* FastingTimer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 067A96D26945EDC11A156765 /* Build configuration list for PBXNativeTarget "FastingTimer" */;
+			buildPhases = (
+				28E49EBF5AA833EA33575610 /* Sources */,
+				9CA167D184EEF96AA40E6620 /* Resources */,
+				EE6D6D3591C63C47A5EB4F4B /* Frameworks */,
+				835AD99E7E94A89A145112FF /* Embed Foundation Extensions */,
+				3D88A08E592BBBB59F6232A5 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				503424349037F477EB8A9ADE /* PBXTargetDependency */,
+				09B59FFEAA6878D33CB6AA42 /* PBXTargetDependency */,
+			);
+			name = FastingTimer;
+			packageProductDependencies = (
+			);
+			productName = FastingTimer;
+			productReference = BFA4E3E2B66F7AD593F85BE9 /* FastingTimer.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		58F96D7C4C639D3774029B3B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					1F919C9087F822BA3DEC98B7 = {
+						DevelopmentTeam = "";
+					};
+					66797244ABDDC72B2C2D2200 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					B4190FAB221B7EAF0CA72B66 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					DEECDAE29CB3A46D83EBAF94 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 0DB0293D237F06B5FF057DB1 /* Build configuration list for PBXProject "FastingTimer" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+				ko,
+			);
+			mainGroup = 96AC043A0568FD73F37AC7D2;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 27D0EAFC33B9F2FC49D1CCDF /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DEECDAE29CB3A46D83EBAF94 /* FastingTimer */,
+				1F919C9087F822BA3DEC98B7 /* FastingTimerTests */,
+				B4190FAB221B7EAF0CA72B66 /* FastingTimerWatch */,
+				66797244ABDDC72B2C2D2200 /* FastingTimerWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		193B8C06EE0BAEC2B14748B1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1AF6D1A18566D3B1E514F97B /* Assets.xcassets in Resources */,
+				E5B056E392BBD996C5BF16A9 /* Localizable.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1CBDDAA474C767AD23F61CEF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A8576AE190BC71344D5D57BF /* Localizable.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9CA167D184EEF96AA40E6620 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4D0D1E1B09CB76AB15F9618A /* Assets.xcassets in Resources */,
+				74E88AB4B0081D7CCD074949 /* Configuration.storekit in Resources */,
+				488C2ABEAB49C1F7EBFD18E7 /* Localizable.strings in Resources */,
+				DC4B06AD7F8B4DB3EDACF6AE /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		100EE3508B6237698F6B6F42 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F1F46D428DEBBA9ED177E8F0 /* FastingActivityAttributes.swift in Sources */,
+				14B6EFDDF677D368E4022972 /* FastingState.swift in Sources */,
+				1B4241844E7195F26B17A18C /* FastingTimerWatchApp.swift in Sources */,
+				FA9D596D64170CABF12E3178 /* SharedConstants.swift in Sources */,
+				28A14629EA0A5D78A16DB7DF /* WatchSessionService.swift in Sources */,
+				4F91DAB90D9DF7019CB7D13C /* WatchTimerView.swift in Sources */,
+				CDDD6598CC47E7D4D726A79C /* WidgetDesignSystem.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		28E49EBF5AA833EA33575610 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				27DFB67AA4E4C9A608AE24F8 /* Achievement.swift in Sources */,
+				3413F61E1328BCA9DA0E174F /* AchievementCardView.swift in Sources */,
+				AF05697EC715CC7AD6D7B275 /* AchievementsGridView.swift in Sources */,
+				A0CB5CAB86154D65D9B17239 /* AchievementsViewModel.swift in Sources */,
+				066E824852199ACE6935E093 /* AppDelegate.swift in Sources */,
+				18CA256BE621F9BA321C6A68 /* AppInfo.swift in Sources */,
+				EC6BED176CFE30787991697F /* CalendarView.swift in Sources */,
+				36D440F857602CBBA01B5F96 /* CircularProgressView.swift in Sources */,
+				A1FA0F841FA4EA474076B232 /* Color+.swift in Sources */,
+				3CDC4EA9D180CD4595DCA8E7 /* Date+.swift in Sources */,
+				85CE58461B3E541DA5949AB7 /* DesignSystem.swift in Sources */,
+				5ACE092707F3B2394974B6E2 /* DevConfiguration.swift in Sources */,
+				2772640FB2D1B6C1F5F416A5 /* DevToolsView.swift in Sources */,
+				E63750D14864A17A059F544D /* DexcomConnectView.swift in Sources */,
+				0BD7976172B55E41E382EB06 /* DexcomService.swift in Sources */,
+				E7F84F9953035158EAC514B2 /* ExerciseLog.swift in Sources */,
+				19C03613F54BC1DE67242BD9 /* ExerciseLogView.swift in Sources */,
+				C2905717E1331D23013345D7 /* FastingActivityAttributes.swift in Sources */,
+				D6762C01FB2B46B9E4B15DA2 /* FastingPlan.swift in Sources */,
+				068B2A96A9EEC99161F97FA7 /* FastingRecord.swift in Sources */,
+				CCBBF254B6CBC3FA571199CE /* FastingRecordRow.swift in Sources */,
+				6C1309E7C649C1B5FDB9384B /* FastingStage.swift in Sources */,
+				B72211961B1CAEBD9619DE1B /* FastingStageView.swift in Sources */,
+				84702E81EF793AD4CD6337A7 /* FastingState.swift in Sources */,
+				86C0FAA1AF7AB88FABB134E4 /* FastingTimerApp.swift in Sources */,
+				8286B1C7C1A2E20DCF774B9D /* FastingTimerMigrationPlan.swift in Sources */,
+				E35EE45EEFDA263A5AA6F728 /* FastingTimerViewModel.swift in Sources */,
+				055BCA1A913A9689B8F934FB /* FeatureFlags.swift in Sources */,
+				6A77E63A9E55E92CEE5827B9 /* GlucoseAnalyticsEngine.swift in Sources */,
+				DC161F3129FD0D73AFA483CE /* GlucoseEntry.swift in Sources */,
+				B9AF3280F83546BB973D96F7 /* GlucoseEntryView.swift in Sources */,
+				574E3D7FE2E2FC7CFAFCB043 /* GlucoseEvent.swift in Sources */,
+				AC479CB10E56AD428565431E /* GlucoseInsightContent.swift in Sources */,
+				83DA2C659A30CDC71C722FFC /* GlucoseLogDashboardView.swift in Sources */,
+				138D36195BD3F29624F11BE9 /* GlucoseOverlayView.swift in Sources */,
+				15CE1FFD36C869BF78F484A6 /* GlucoseReading.swift in Sources */,
+				C554A0C8180C1F4E1381FFB8 /* GlucoseStatsView.swift in Sources */,
+				9C28C80EC7BDA5AE3F2D379F /* GlucoseTrendChartView.swift in Sources */,
+				C4E361D0074BDB7CB3ED5ADD /* GlucoseViewModel.swift in Sources */,
+				B46B50AE73099D64AB079C39 /* HapticService.swift in Sources */,
+				DBD2F4499D812486886A8E59 /* HealthInsightsView.swift in Sources */,
+				5EEB90F2E432CBFA61AD0638 /* HealthKitService.swift in Sources */,
+				F6E112506A1FA93C0E787D79 /* HistoryView.swift in Sources */,
+				2F7F0AD5A00418EAEBA44071 /* HistoryViewModel.swift in Sources */,
+				D9E9CFA3C1CA556EBD0A182B /* InputValidator.swift in Sources */,
+				C29C207EDB231BAD238FCCBB /* InsightCardView.swift in Sources */,
+				E58C5B54D5965CA8CDA71F9B /* InsightsCarouselView.swift in Sources */,
+				212994183D4FEF1ABF6D07D8 /* InsightsViewModel.swift in Sources */,
+				271F94E177DEFCE3CA81F1DA /* KeychainService.swift in Sources */,
+				B8BD0F4C89C6E64697E02398 /* LiveActivityService.swift in Sources */,
+				A74610DCC222683301478E86 /* MealLog.swift in Sources */,
+				D90052CCF58847A0571A0CA4 /* MealLogView.swift in Sources */,
+				D78D3BA63AC2803CA25E8F5A /* MealResponseScore.swift in Sources */,
+				2B239D09F45A8EFD258E8196 /* MealResponseScoreView.swift in Sources */,
+				5791D37E8186B3FBEF5F9233 /* MetricKitService.swift in Sources */,
+				B30489801F9BCFB38D29E281 /* NetworkMonitor.swift in Sources */,
+				EC5C7FE26C03FFB1E6D92109 /* NetworkRetry.swift in Sources */,
+				1E2C7DC851562B48D7C3DF5B /* NotificationPermissionView.swift in Sources */,
+				891F955DE3EFE797088C1CDF /* NotificationService.swift in Sources */,
+				00F7BAD0F84D8D180CF19795 /* OnboardingView.swift in Sources */,
+				6EA26EC472BA0AC56B7F6EAD /* OnboardingViewModel.swift in Sources */,
+				011875B5E14C594866A39EE6 /* PaywallView.swift in Sources */,
+				8907C95781A81CA1C48840E4 /* PlanSelectionView.swift in Sources */,
+				287E376AF273C8DC035E7E83 /* PlanSelectorView.swift in Sources */,
+				E94FC8ACEDF50620E8FB3061 /* PremiumBadgeView.swift in Sources */,
+				A82BE0CE7E3A71969CCD066F /* PricingOptionButton.swift in Sources */,
+				9ED7BE3E6054A6486D54FF33 /* RootTabView.swift in Sources */,
+				99C07DA6E8E2319BA2C3B1D0 /* SchemaV1.swift in Sources */,
+				ADC9F147EE84BB9269CE200F /* ScreenshotSeeder.swift in Sources */,
+				79CEEF6453E6B44252BE111F /* ServiceProtocols.swift in Sources */,
+				E119F9630B0BC0FBB0A3F37E /* SettingsPremiumSection.swift in Sources */,
+				BE56508CCD157FD892D2039D /* SettingsView.swift in Sources */,
+				C70A08E567CDB03EA32AA19C /* SharedConstants.swift in Sources */,
+				7F91510DC68198627CCE88CA /* SplashView.swift in Sources */,
+				35BA4D264C7ED22B6EDFDE45 /* StatChartView.swift in Sources */,
+				986A45AB94079DF0BB33D05B /* StatisticsView.swift in Sources */,
+				098918A09084FAB3C8A8692F /* StatisticsViewModel.swift in Sources */,
+				EBA557A658D173ED2B0F2D9A /* StoreKitService.swift in Sources */,
+				E093D8E1B2808346F07965C8 /* String+.swift in Sources */,
+				88D2519CC385E5F4A3C9649F /* Strings.swift in Sources */,
+				8290FC59985529F978FE385D /* SubscriptionViewModel.swift in Sources */,
+				4E10CACA7BB9154F1B673E27 /* TimeInterval+.swift in Sources */,
+				FD7BD65D140825109FECE0FD /* TimerControlButton.swift in Sources */,
+				288A4400824736E4110A02E4 /* TimerGlucoseBadge.swift in Sources */,
+				D4D27283F12C364BAF171D82 /* TimerView.swift in Sources */,
+				D21126600BB41C2E52A1B643 /* UnifiedGlucoseChartConfig.swift in Sources */,
+				225DD439E54AFCD7A58DF909 /* UnifiedGlucoseChartView.swift in Sources */,
+				D5ED8D103C1FB742B86DBF4C /* UnifiedGlucoseProvider.swift in Sources */,
+				652988030D666D9A25582F9E /* Values.swift in Sources */,
+				55C7DEA96BACBC9A94C21D56 /* WatchConnectivityService.swift in Sources */,
+				86FA96B02CD60D7D8553B208 /* WeeklyInsightsView.swift in Sources */,
+				569B44A22CB1A9B761C3AE35 /* WeightInsightContent.swift in Sources */,
+				DB4AC97482735379A6E5C71B /* WidgetDesignSystem.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		372FDEA30FEE69583A6955DC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BC1647E118ABBF26E850D0C3 /* AchievementModelTests.swift in Sources */,
+				B604507146C979F0195D0D67 /* AchievementsViewModelTests.swift in Sources */,
+				7B9A0DB06845711FC3F177C1 /* DexcomServiceTests.swift in Sources */,
+				841E38795F6570A7F3B16852 /* FastingPlanTests.swift in Sources */,
+				E00AD827E3A384E1E7C42234 /* FastingRecordTests.swift in Sources */,
+				3DF55FBFF029892763EB9C26 /* FastingStateTests.swift in Sources */,
+				12DA41C3DE82688FBB74303B /* FastingTimerViewModelMockTests.swift in Sources */,
+				B3A72808459270DE0F21BC3E /* FastingTimerViewModelTests.swift in Sources */,
+				33AE1733721C3321BBB46D93 /* GlucoseAnalyticsEngineTests.swift in Sources */,
+				2D802A805B28658A95197D14 /* GlucoseReadingTests.swift in Sources */,
+				D8C07E07AE369F9DD8E8D8C4 /* GlucoseTrendTests.swift in Sources */,
+				99DB42C238B5AE28DF9F9F01 /* GlucoseViewModelMockTests.swift in Sources */,
+				852A8DD254E060C4C2CBE38C /* GlucoseViewModelTests.swift in Sources */,
+				1813A0BC199E06A34AFC5EF1 /* HealthKitGlucoseTests.swift in Sources */,
+				94CF8B4E645679EB8BAAF2DD /* HealthKitServiceTests.swift in Sources */,
+				1D7E046B5B63613CC2DFF89B /* HistoryViewModelTests.swift in Sources */,
+				EEFD0467FFF7EEC41A673428 /* InputValidatorTests.swift in Sources */,
+				F5A9365FE6F9983635212E47 /* InsightsViewModelTests.swift in Sources */,
+				D5100F5291239B46D2871B28 /* KeychainServiceTests.swift in Sources */,
+				9459BEB3A80AD04B5D39DCA8 /* LiveActivityServiceTests.swift in Sources */,
+				B891AE963561138839B6F638 /* MockServices.swift in Sources */,
+				66924FC6DEC0CB553CD6EFE3 /* NetworkRetryTests.swift in Sources */,
+				FE556BC523E4F1F9187EAB28 /* NotificationServiceTests.swift in Sources */,
+				599C2E389CF6F6B2579A57E7 /* OnboardingViewModelTests.swift in Sources */,
+				57DD6B95DF2BF4672A1A700C /* StatisticsViewModelTests.swift in Sources */,
+				6273BFFAD20786A9B0FDBF5B /* StoreKitServiceTests.swift in Sources */,
+				B24ECBABABC77B08FE0154A2 /* SubscriptionViewModelMockTests.swift in Sources */,
+				0B1BF22094797DDF4CB48301 /* WatchConnectivityServiceTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CC0EE9F3FCD58E22F68A9FE0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				40752A3061324B093265CEE8 /* FastingActivityAttributes.swift in Sources */,
+				22DF835B0702019991AC9E41 /* FastingLiveActivity.swift in Sources */,
+				50F0AEA9B404CE437AFBA4D7 /* FastingState.swift in Sources */,
+				F42021319542A0F8EE429FE1 /* FastingTimerWidgetBundle.swift in Sources */,
+				98FFF4874DD5388644A468B8 /* HomeWidgetProvider.swift in Sources */,
+				75C9EFF1B724079ED3CD29B8 /* HomeWidgetView.swift in Sources */,
+				E8E60B77A83E7F82D2A01193 /* LockScreenWidgetProvider.swift in Sources */,
+				E3812BF405A38190B62F1999 /* LockScreenWidgetView.swift in Sources */,
+				00C4241FD3DD53EAC18624AD /* SharedConstants.swift in Sources */,
+				9E9C78615EB58CFD3FCAF1F2 /* WidgetDesignSystem.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		09B59FFEAA6878D33CB6AA42 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B4190FAB221B7EAF0CA72B66 /* FastingTimerWatch */;
+			targetProxy = B87071D4DEA24A7CD841ADBA /* PBXContainerItemProxy */;
+		};
+		503424349037F477EB8A9ADE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 66797244ABDDC72B2C2D2200 /* FastingTimerWidget */;
+			targetProxy = 5779F2F80C6E366B12AAF73B /* PBXContainerItemProxy */;
+		};
+		8EFF5E1958127460D202D291 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DEECDAE29CB3A46D83EBAF94 /* FastingTimer */;
+			targetProxy = 2DDFC0418DC3B8EE02C43DC1 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		ADFB56F2C3179C142A214DFA /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				7B24D2B2FCDB2F0B0F2F6EE6 /* en */,
+				FF2ABE7FC9ACEF8352097226 /* ko */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+		C092B161CDAFEFA075D35AFF /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				C748D28A7FA741371982FA8A /* en */,
+				3A7A7746E2C96DB2D612D065 /* ko */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+		C8F04FEE3005ADF9B15F000B /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				6D3471E4218137DC42BC80FB /* en */,
+				F856A5D4E285340ABF281DEB /* ko */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		2AFE29930C7CC8714172E00F /* Dev */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = FastingTimerWidget/FastingTimerWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = FastingTimerWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.andygile.fastingtimer.widget;
+				PRODUCT_NAME = FastingTimerWidgetExtension;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Dev;
+		};
+		319FCD6FF8952A5CAA37A238 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = FastingTimer/FastingTimer.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Fastage;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Fastage reads your weight and blood glucose data to show health insights alongside your fasting progress.";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "Fastage can save your weight data to Apple Health.";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.andygile.fastingtimer;
+				PRODUCT_MODULE_NAME = FastingTimer;
+				PRODUCT_NAME = Fastage;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		404FD2EA4737FE4EF6C950A0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.andygile.fastingtimer.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Fastage.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Fastage";
+			};
+			name = Release;
+		};
+		652450DD0EF468B148660EB1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Fastage;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.andygile.fastingtimer;
+				PRODUCT_BUNDLE_IDENTIFIER = com.andygile.fastingtimer.watchkitapp;
+				PRODUCT_NAME = "Fastage Watch";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		668547CBD92B85452DC1D8B4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = FastingTimerWidget/FastingTimerWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = FastingTimerWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.andygile.fastingtimer.widget;
+				PRODUCT_NAME = FastingTimerWidgetExtension;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		84B2F271A23777812E004C08 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 9;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		85AF08FD298FB26A90FF0579 /* Dev */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = FastingTimer/FastingTimer.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Fastage DEV";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Fastage reads your weight and blood glucose data to show health insights alongside your fasting progress.";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "Fastage can save your weight data to Apple Health.";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.andygile.fastingtimer;
+				PRODUCT_MODULE_NAME = FastingTimer;
+				PRODUCT_NAME = Fastage;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEV_MODE";
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Dev;
+		};
+		8B25E07792072A0BDC7CA88E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.andygile.fastingtimer.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Fastage.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Fastage";
+			};
+			name = Debug;
+		};
+		9D0F3FC92638C545DC05EC97 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = FastingTimerWidget/FastingTimerWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = FastingTimerWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.andygile.fastingtimer.widget;
+				PRODUCT_NAME = FastingTimerWidgetExtension;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B9B76C9A4DA422BC7335846B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 9;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		B9EF854C074F9426295E3128 /* Dev */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.andygile.fastingtimer.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Fastage.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Fastage";
+			};
+			name = Dev;
+		};
+		BC6067575537E3CFE34FD348 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = FastingTimer/FastingTimer.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Fastage;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "Fastage reads your weight and blood glucose data to show health insights alongside your fasting progress.";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "Fastage can save your weight data to Apple Health.";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.andygile.fastingtimer;
+				PRODUCT_MODULE_NAME = FastingTimer;
+				PRODUCT_NAME = Fastage;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		C538E60A782221033454BB5F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Fastage;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.andygile.fastingtimer;
+				PRODUCT_BUNDLE_IDENTIFIER = com.andygile.fastingtimer.watchkitapp;
+				PRODUCT_NAME = "Fastage Watch";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		DCA79A666AACEC2724CE99F4 /* Dev */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Fastage;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.andygile.fastingtimer;
+				PRODUCT_BUNDLE_IDENTIFIER = com.andygile.fastingtimer.watchkitapp;
+				PRODUCT_NAME = "Fastage Watch";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Dev;
+		};
+		DDD2C704E66622459280DED6 /* Dev */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 9;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Dev;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		067A96D26945EDC11A156765 /* Build configuration list for PBXNativeTarget "FastingTimer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC6067575537E3CFE34FD348 /* Debug */,
+				85AF08FD298FB26A90FF0579 /* Dev */,
+				319FCD6FF8952A5CAA37A238 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0DB0293D237F06B5FF057DB1 /* Build configuration list for PBXProject "FastingTimer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B9B76C9A4DA422BC7335846B /* Debug */,
+				DDD2C704E66622459280DED6 /* Dev */,
+				84B2F271A23777812E004C08 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B2C9D00107E4E95C35756B7C /* Build configuration list for PBXNativeTarget "FastingTimerWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				668547CBD92B85452DC1D8B4 /* Debug */,
+				2AFE29930C7CC8714172E00F /* Dev */,
+				9D0F3FC92638C545DC05EC97 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E32C81B43384515F4A788718 /* Build configuration list for PBXNativeTarget "FastingTimerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8B25E07792072A0BDC7CA88E /* Debug */,
+				B9EF854C074F9426295E3128 /* Dev */,
+				404FD2EA4737FE4EF6C950A0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E87804B2168A089C62204873 /* Build configuration list for PBXNativeTarget "FastingTimerWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C538E60A782221033454BB5F /* Debug */,
+				DCA79A666AACEC2724CE99F4 /* Dev */,
+				652450DD0EF468B148660EB1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 58F96D7C4C639D3774029B3B /* Project object */;
+}

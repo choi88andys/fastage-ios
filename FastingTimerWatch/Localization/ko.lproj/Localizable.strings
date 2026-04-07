@@ -1,0 +1,13 @@
+// MARK: - Watch Timer
+"stopFastingAlertTitle" = "단식을 종료할까요?";
+"stopFastingAlertMessage" = "단식 기록이 저장됩니다.";
+"stopFasting" = "종료";
+"cancel" = "취소";
+"ok" = "확인";
+"startFasting" = "시작";
+"readyToFast" = "단식 준비 완료";
+"fastingComplete" = "완료!";
+
+// MARK: - Watch Connection
+"watchConnectionError" = "iPhone 연결 안 됨";
+"watchConnectionErrorMessage" = "동기화하려면 iPhone에서 Fastage 앱을 열어주세요.";

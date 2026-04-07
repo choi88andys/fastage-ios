@@ -1,0 +1,304 @@
+// MARK: - Tab
+"tabTimer" = "타이머";
+"tabHistory" = "기록";
+"tabStatistics" = "통계";
+"tabSettings" = "설정";
+
+// MARK: - Timer
+"startFasting" = "단식 시작";
+"stopFasting" = "단식 종료";
+"fastingInProgress" = "단식 중";
+"eatingWindow" = "식사 시간";
+"fastingComplete" = "단식 완료!";
+"elapsed" = "경과";
+"remaining" = "남은 시간";
+"goalReached" = "목표 달성!";
+
+// MARK: - Onboarding
+"onboardingWelcomeTitle" = "Fastage에\n오신 것을 환영합니다";
+"onboardingWelcomeBody" = "간헐적 단식을 쉽게 관리하세요.\n꾸준한 실천으로 건강 목표를 달성하세요.";
+"onboardingPlanTitle" = "플랜을 선택하세요";
+"onboardingPlanBody" = "자신에게 맞는 단식 일정을 선택하세요.\n나중에 언제든 변경할 수 있습니다.";
+"onboardingNotificationTitle" = "알림 설정";
+"onboardingNotificationBody" = "단식 종료 시간에 알림을 받아\n식사 시간을 놓치지 마세요.";
+"getStarted" = "시작하기";
+"next" = "다음";
+"skip" = "건너뛰기";
+"enableNotifications" = "알림 허용";
+"maybeLater" = "나중에";
+
+// MARK: - History
+"history" = "기록";
+"noRecords" = "아직 단식 기록이 없습니다.\n첫 번째 단식을 시작해보세요!";
+"completed" = "완료";
+"incomplete" = "미완료";
+
+// MARK: - Statistics
+"statistics" = "통계";
+"currentStreak" = "연속 일수";
+"longestStreak" = "최장 연속";
+"totalFasts" = "총 단식 횟수";
+"averageDuration" = "평균 시간";
+"thisWeek" = "이번 주";
+"thisMonth" = "이번 달";
+"premiumRequired" = "프리미엄 필요";
+
+// MARK: - Settings
+"settings" = "설정";
+"fastingPlan" = "단식 플랜";
+"notifications" = "알림";
+"restorePurchases" = "구매 복원";
+"upgradeToPremium" = "프리미엄으로 업그레이드";
+"premium" = "PRO";
+"version" = "버전";
+
+// MARK: - Paywall
+"paywallTitle" = "프리미엄 잠금 해제";
+"paywallSubtitle" = "고급 기능으로 단식 여정을 더욱 효과적으로 관리하세요.";
+"paywallFeature1" = "모든 단식 플랜 (18:6, 20:4, OMAD)";
+"paywallFeature2" = "상세 통계 및 차트";
+"paywallFeature3" = "연속 기록 및 성취";
+"paywallFeature4" = "홈 및 잠금 화면 위젯";
+"paywallFeature5" = "건강 인사이트 및 체중 추적";
+"paywallFeature6" = "Apple Watch 연동";
+"weekly" = "주간";
+"yearly" = "연간";
+"freeTrial" = "3일 무료 체험";
+"subscribe" = "구독하기";
+"termsOfService" = "이용약관";
+"privacyPolicy" = "개인정보 처리방침";
+
+// MARK: - Notification
+"fastingCompleteNotificationTitle" = "단식 완료! 🎉";
+"fastingCompleteNotificationBody" = "잘 하셨어요! 단식 시간이 종료되었습니다. 식사하세요!";
+
+// MARK: - General
+"cancel" = "취소";
+"ok" = "확인";
+"days" = "일";
+"hours" = "시간";
+"minutes" = "분";
+"error" = "오류";
+"on" = "켜짐";
+"off" = "꺼짐";
+"saveErrorTitle" = "저장 실패";
+"saveErrorMessage" = "항목을 저장할 수 없습니다. 다시 시도해 주세요.";
+"loading" = "로딩 중...";
+
+// MARK: - Fasting Plan Descriptions
+"fastingPlan1212Description" = "12시간 단식, 12시간 식사 — 입문자용";
+"fastingPlan1410Description" = "14시간 단식, 10시간 식사 — 아침 거르기";
+"fastingPlan168Description" = "16시간 단식, 8시간 식사";
+"fastingPlan186Description" = "18시간 단식, 6시간 식사";
+"fastingPlan204Description" = "20시간 단식, 4시간 식사";
+"fastingPlanOMADDescription" = "하루 한 끼 — 23시간 단식";
+
+// MARK: - Difficulty Levels
+"difficultyBeginner" = "입문";
+"difficultyEasy" = "쉬움";
+"difficultyModerate" = "보통";
+"difficultyIntermediate" = "중급";
+"difficultyAdvanced" = "상급";
+"difficultyExpert" = "전문가";
+
+// MARK: - Fasting Stages
+"stageFed" = "소화 단계";
+"stageEarlyFasting" = "초기 단식";
+"stageFatBurning" = "지방 연소";
+"stageKetosis" = "케토시스";
+"stageDeepKetosis" = "심화 케토시스";
+"stageAutophagy" = "자가포식";
+"stageDeepAutophagy" = "심층 자가포식";
+
+"stageFedDesc" = "몸이 영양분을 소화·흡수하는 중입니다. 혈당과 인슐린이 활성 상태입니다.";
+"stageEarlyFastingDesc" = "혈당이 안정되고 인슐린이 감소합니다. 저장된 에너지를 사용하기 시작합니다.";
+"stageFatBurningDesc" = "글리코겐이 고갈되고 있습니다. 체지방을 연료로 전환하기 시작합니다.";
+"stageKetosisDesc" = "케톤체 생성이 시작됩니다. 지방이 주요 에너지원이 됩니다.";
+"stageDeepKetosisDesc" = "케톤 수치가 높아집니다. 정신이 맑아지고 지방에서 안정적인 에너지를 얻습니다.";
+"stageAutophagyDesc" = "세포 청소가 시작됩니다. 손상된 단백질과 노후 세포 성분이 재활용됩니다.";
+"stageDeepAutophagyDesc" = "성장 호르몬이 급증합니다. 깊은 세포 수리와 재생이 진행 중입니다.";
+
+"nextStageHint" = "다음: %@ 까지";
+
+// MARK: - HealthKit
+"healthInsights" = "건강 인사이트";
+"healthKitPrompt" = "Apple 건강 앱과 연결하여 단식 여정과 함께 체중 변화를 추적하세요.";
+"connectHealthKit" = "건강 앱 연결";
+"noWeightData" = "아직 체중 데이터가 없습니다. Apple 건강 앱에서 체중을 기록하세요.";
+"currentWeight" = "현재 체중";
+"monthlyChange" = "30일 변화";
+
+// MARK: - Disclaimer
+"healthDisclaimer" = "이 앱은 전문적인 의료 조언을 대체하지 않습니다. 단식 프로그램을 시작하기 전에 의료 전문가와 상담하세요.";
+
+// MARK: - Privacy
+"privacyTitle" = "개인정보 보호";
+"privacyNoAccount" = "계정 가입 불필요";
+"privacyNoTracking" = "추적 및 분석 없음";
+"privacyLocalData" = "모든 데이터는 기기에만 저장";
+"privacyNoAds" = "광고 없음";
+"privacyTagline" = "데이터는 기기에만 저장됩니다. 계정 없이, 추적 없이.";
+
+// MARK: - Alert
+"stopFastingAlertTitle" = "단식을 종료할까요?";
+"stopFastingAlertMessage" = "현재 단식 세션이 미완료로 저장됩니다.";
+"confirm" = "확인";
+"completeFasting" = "단식 완료";
+"tapToReturnToday" = "탭하여 오늘로 이동";
+"showAll" = "전체 보기";
+
+// MARK: - Glucose / CGM Pro
+"glucoseTitle" = "혈당";
+"connectDexcom" = "덱스콤 CGM 연결";
+"disconnectDexcom" = "연결 해제";
+"dexcomConnected" = "덱스콤 연결됨";
+"dexcomNotConnected" = "연결되지 않음";
+"currentGlucose" = "현재 혈당";
+"glucoseStats" = "혈당 통계";
+"averageGlucose" = "평균 혈당";
+"timeInRange" = "목표 범위 내 시간";
+"glucoseVariability" = "변동성";
+"fastingAverage" = "단식 중 평균";
+"eatingAverage" = "식사 중 평균";
+"mealScore" = "식후 혈당 반응 점수";
+"weeklyInsights" = "주간 인사이트";
+"stageVerified" = "단계 확인됨";
+"stageUnverified" = "단계 미확인";
+"noGlucoseData" = "혈당 데이터가 없습니다";
+"monthly" = "월간";
+"dexcomSection" = "덱스콤 CGM";
+"glucoseTrend" = "혈당 추이";
+"sevenDays" = "7일";
+"fourteenDays" = "14일";
+"thirtyDays" = "30일";
+"improving" = "개선 중";
+"stable" = "안정";
+"declining" = "하락 중";
+"glucoseUnit" = "mg/dL";
+"minutesAgo" = "분 전";
+
+// MARK: - Unified Glucose Chart
+"cgmSource" = "CGM";
+"manualEntry" = "수동 입력";
+
+// MARK: - Manual Glucose Logging
+"addGlucose" = "혈당 기록";
+"addMeal" = "식사 기록";
+"addExercise" = "운동 기록";
+"save" = "저장";
+"glucoseContextTitle" = "언제 측정했나요?";
+"glucoseContextFasting" = "공복";
+"glucoseContextPreMeal" = "식전";
+"glucoseContextPostMeal" = "식후";
+"glucoseContextBeforeSleep" = "취침 전";
+"glucoseContextOther" = "기타";
+"glucoseEntryTime" = "시간";
+"glucoseEntryNote" = "메모";
+"glucoseEntryNotePlaceholder" = "메모 (선택)...";
+"mealType" = "식사 종류";
+"mealBreakfast" = "아침";
+"mealLunch" = "점심";
+"mealDinner" = "저녁";
+"mealSnack" = "간식";
+"mealCarbs" = "탄수화물 (선택)";
+"mealCarbsHint" = "예상 탄수화물 섭취량 (그램)";
+"mealNotePlaceholder" = "무엇을 먹었나요?";
+"exerciseType" = "운동 종류";
+"exerciseWalking" = "걷기";
+"exerciseRunning" = "달리기";
+"exerciseCycling" = "자전거";
+"exerciseStrength" = "근력운동";
+"exerciseYoga" = "요가";
+"exerciseSwimming" = "수영";
+"exerciseHIIT" = "HIIT";
+"exerciseOther" = "기타";
+"exerciseIntensity" = "강도";
+"intensityLight" = "가벼운";
+"intensityModerate" = "보통";
+"intensityIntense" = "격렬한";
+"exerciseDuration" = "시간";
+"recentActivity" = "최근 활동";
+
+/* Accessibility */
+"accessibilityPreviousMonth" = "이전 달";
+"accessibilityNextMonth" = "다음 달";
+"accessibilityFastingCompleted" = "단식 완료";
+"accessibilityFastingIncomplete" = "단식 미완료";
+"accessibilityPremiumRequired" = "프리미엄 필요";
+"accessibilitySelectPlan" = "단식 계획 선택";
+"accessibilityCurrentPlan" = "현재 계획";
+"accessibilityGlucoseValue" = "혈당 수치";
+"accessibilityStatPeriod" = "통계 기간";
+"accessibilityActiveDays" = "활동일";
+"accessibilityTotalSessions" = "총 세션";
+"accessibilityWeightChart" = "체중 추이 차트";
+
+/* Insights */
+"personalInsights" = "나의 인사이트";
+"insightsEmptyTitle" = "인사이트";
+"insightsEmptyBody" = "첫 번째 단식을 완료하면 개인 인사이트가 나타납니다";
+"insightBestDay" = "최고의 요일";
+"insightBestDayDetail" = "%d회 완료";
+"insightFavoritePlan" = "즐겨찾는 플랜";
+"insightFavoritePlanDetail" = "전체의 %d%%";
+"insightDurationTrend" = "시간 추세";
+"insightDurationTrendDetail" = "지난주 대비";
+"insightKetosisTime" = "케토시스 구간";
+"insightKetosisTimeValue" = "%d시간";
+"insightKetosisTimeDetail" = "이번 주 케토시스 시간";
+"insightCompletionRate" = "완료율";
+"insightCompletionRateDetail" = "%d회 중 %d회";
+"insightTotalHours" = "총 단식";
+"insightTotalHoursValue" = "%d시간";
+"insightTotalHoursDetail" = "누적 단식 시간";
+
+/* Heatmap */
+"heatmapTitle" = "일관성";
+"heatmapLess" = "적음";
+"heatmapMore" = "많음";
+"heatmapAccessibility" = "12주간 단식 일관성 히트맵";
+
+/* Achievements */
+"achievements" = "업적";
+"achievementsEmptyTitle" = "나의 뱃지";
+"achievementsEmptyBody" = "단식을 시작하면 첫 번째 뱃지를 획득할 수 있습니다";
+"achievementFirstFast" = "첫 단식";
+"achievementFirstFastDesc" = "첫 번째 단식 완료";
+"achievementWeekWarrior" = "일주일 전사";
+"achievementWeekWarriorDesc" = "7일 연속 단식 달성";
+"achievementMonthStrong" = "한 달의 힘";
+"achievementMonthStrongDesc" = "30일 연속 단식 달성";
+"achievementCenturion" = "백전용사";
+"achievementCenturionDesc" = "100회 단식 완료";
+"achievementFatBurner" = "지방 연소";
+"achievementFatBurnerDesc" = "지방 연소 단계 도달";
+"achievementKetosisExplorer" = "케토시스 탐험가";
+"achievementKetosisExplorerDesc" = "케토시스 단계 최초 도달";
+"achievementAutophagyMaster" = "오토파지 마스터";
+"achievementAutophagyMasterDesc" = "오토파지 단계 도달";
+"achievementEarlyBird" = "얼리버드";
+"achievementEarlyBirdDesc" = "오전 8시 전 단식 시작 5회";
+"achievementNightOwl" = "올빼미";
+"achievementNightOwlDesc" = "오후 8시 이후 단식 시작 5회";
+"achievementPerfectWeek" = "완벽한 한 주";
+"achievementPerfectWeekDesc" = "7일 연속 매일 단식";
+"achievementLevelUp" = "레벨 업";
+"achievementLevelUpDesc" = "더 긴 단식 플랜으로 진급";
+"achievementPlanExplorer" = "플랜 탐험가";
+"achievementPlanExplorerDesc" = "3가지 이상 플랜 시도";
+"achievementMarathon" = "마라톤";
+"achievementMarathonDesc" = "24시간 단식 완료";
+"achievementHalfDayHero" = "반일 영웅";
+"achievementHalfDayHeroDesc" = "12시간 이상 단식 10회 완료";
+"achievementIronWill" = "철의 의지";
+"achievementIronWillDesc" = "20시간 이상 단식 5회 완료";
+"unlockGlucose" = "혈당 추적 잠금 해제";
+"unlockGlucoseBody" = "Premium으로 혈당, 식사, 운동을 기록하세요";
+
+/* HealthKit Glucose */
+"glucoseFromHealthKit" = "혈당";
+"glucoseSource" = "출처";
+"glucoseFromHealthKitNote" = "Apple 건강에서 동기화된 혈당 데이터 (Dexcom, Libre 등)";
+
+/* General (Supplementary) */
+"range" = "범위";

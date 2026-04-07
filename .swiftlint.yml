@@ -1,0 +1,81 @@
+# SwiftLint configuration for FastingTimer
+# MVVM + @Observable architecture
+
+included:
+  - FastingTimer
+  - FastingTimerWidget
+  - FastingTimerTests
+
+excluded:
+  - DerivedData
+  - .build
+  - vendor
+
+disabled_rules:
+  - force_cast
+  - force_unwrapping
+  - todo
+  - trailing_comma
+  - type_body_length
+  - file_length
+  - function_body_length
+  - trailing_whitespace
+  - trailing_newline
+
+opt_in_rules:
+  - closure_spacing
+  - contains_over_filter_count
+  - discouraged_optional_boolean
+  - empty_string
+  - fatal_error_message
+  - first_where
+  - modifier_order
+  - overridden_super_call
+  - redundant_nil_coalescing
+  - sorted_first_last
+  - unneeded_parentheses_in_closure_argument
+  - vertical_whitespace_closing_braces
+
+line_length:
+  warning: 250
+  error: 400
+  ignores_comments: true
+  ignores_urls: true
+
+identifier_name:
+  min_length:
+    warning: 1
+  max_length:
+    warning: 60
+    error: 80
+  allowed_symbols: ["_"]
+  excluded:
+    - id
+    - x
+    - y
+    - i
+
+type_name:
+  min_length:
+    warning: 3
+  max_length:
+    warning: 50
+    error: 60
+
+large_tuple:
+  warning: 4
+
+cyclomatic_complexity:
+  warning: 15
+  error: 25
+
+custom_rules:
+  no_print_in_production:
+    name: "No print() in production code"
+    regex: "\\bprint\\s*\\("
+    match_kinds:
+      - identifier
+    message: "Use os_log or Logger instead of print() in production code"
+    severity: warning
+    included: "FastingTimer/"
+    excluded: "FastingTimerTests/"
